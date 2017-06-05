@@ -26,7 +26,7 @@ Contact us if you require additional help to configure the Asgard instance to us
 
 Click on a platform related link below to start spinning up the EC2 node with pre-installed Asgard.
 
-- [Asgard-1.5.1 v2 for Debian 8 Linux] (https://aws.amazon.com/marketplace/pp/B017SX1YC4)
+- [Asgard-1.5.1 v2 for Debian 8 Linux | https://aws.amazon.com/marketplace/pp/B017SX1YC4]
 - [Asgard-1.5.1 v2 for RedHat Linux 7.3] (https://aws.amazon.com/marketplace/pp/B017SWBB5K)
 - [Asgard-1.5.1 v2 for Amazon Linux] (https://aws.amazon.com/marketplace/pp/B017BN7OWA)
 - [Asgard-1.5.1 v2 for SUSE Linux 12] (https://aws.amazon.com/marketplace/pp/B017XM0MT6)
