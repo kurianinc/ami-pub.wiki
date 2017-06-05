@@ -26,42 +26,45 @@ Contact us if you require additional help to configure the Asgard instance to us
 
 Click on a platform related link below to start spinning up the EC2 node with pre-installed Asgard.
 
-Asgard-1.5.1 v2 for Debian 8 Linux
-Asgard-1.5.1 v2 for RedHat Linux 7.3
-Asgard-1.5.1 v2 for Amazon Linux
-Asgard-1.5.1 v2 for SUSE Linux 12
-Asgard-1.5.1 v2 for Ubuntu Linux
-Asgard-1.5.1 v2 for Fedora Linux
-Asgard-1.5.1 v2 for CentOS 7
+- [Asgard-1.5.1 v2 for Debian 8 Linux] (https://aws.amazon.com/marketplace/pp/B017SX1YC4)
+- [Asgard-1.5.1 v2 for RedHat Linux 7.3] (https://aws.amazon.com/marketplace/pp/B017SWBB5K)
+- [Asgard-1.5.1 v2 for Amazon Linux] (https://aws.amazon.com/marketplace/pp/B017BN7OWA)
+- [Asgard-1.5.1 v2 for SUSE Linux 12] (https://aws.amazon.com/marketplace/pp/B017XM0MT6)
+- [Asgard-1.5.1 v2 for Ubuntu Linux] (https://aws.amazon.com/marketplace/pp/B017SVUML0)
+- [Asgard-1.5.1 v2 for Fedora Linux] (https://aws.amazon.com/marketplace/pp/B017SWU7M8)
+- [Asgard-1.5.1 v2 for CentOS 7](https://aws.amazon.com/marketplace/pp/B01876K7BU)
+
 If the OS platform you require is not listed here, contact us, we are open to release custom AMIs per request basis.
 
 # Configuration
 
-Create an IAM role that has all the required policies to access various objects in your AWS account that Asgard would manage. Details are documented here https://github.com/Netflix/asgard/wiki/Amazon-IAM-Role-Policies. Granting FullAdminAccess is an alternative.
-Spin up the EC2 instance from the Asgard AMI with the IAM role above assigned to it. Open inbound traffic on ports 22 and 8080, these network accesses must be very restrictive and shouldn’t be opened to Internet.
+- Create an IAM role that has all the required policies to access various objects in your AWS account that Asgard would manage. Details are documented here https://github.com/Netflix/asgard/wiki/Amazon-IAM-Role-Policies. Granting FullAdminAccess is an alternative.
+- Spin up the EC2 instance from the Asgard AMI with the IAM role above assigned to it. Open inbound traffic on ports 22 and 8080, these network accesses must be very restrictive and shouldn’t be opened to Internet.
 The Asgard UI will be available at http://ASGARD-EC2-INSTANCE:8080. But, this will not be pointing to your AWS accounts yet.
 On the UI, check if all the EC2 node types that you need are listed and with correct data. If not, collect the missing data from various sources below:
 http://www.ec2instances.info/
 http://ec2pricing.iconara.info/
- http://aws.amazon.com/ec2/pricing/
- http://aws.amazon.com/ec2/instance-types/
-ssh to the EC2 node as a user depending on the Linux distribution:
+http://aws.amazon.com/ec2/pricing/
+http://aws.amazon.com/ec2/instance-types/
+- ssh to the EC2 node as a user depending on the Linux distribution:
 “ec2-user” on Amazon Linux, SuSE Linux, and RedHat Linux versions,
 “centos” on Cent OS,
 “fedora” on Fedora,
 “ubuntu” on Ubuntu and
 “admin” on Debian
-Update /opt/asgard/Config.groovy with your AWS account numbers and names. Also, add/update any missing info about the required EC2 node types. Directions are available in the sample file.
+- Update /opt/asgard/Config.groovy with your AWS account numbers and names. Also, add/update any missing info about the required EC2 node types. Directions are available in the sample file.
 Restart Asgard service:
-sudo service asgard restart 
-Access the Asgard UI on the browser at http://ASGARD-EC2-INSTANCE:8080
+`sudo service asgard restart` 
+- Access the Asgard UI on the browser at http://ASGARD-EC2-INSTANCE:8080
+
 The configuration of the EC2 node and the Java settings depend on the number of objects defined in your AWS account. If you see out-of-memory exceptions in the Asgard or Tomcat log,  consider using a larger EC2 node and fine-tune Java and Tomcat settings based on the recommendations provided at https://github.com/Netflix/asgard
 Maintenance and Troubleshooting
 
-Look at the Tomcat log for any startup or run-time issues at /opt/tomcat/logs/catalina.out
+- Look at the Tomcat log for any startup or run-time issues at /opt/tomcat/logs/catalina.out
 For Asgard specific issues look at /opt/tomcat/asgard.log
 Look at the troubleshooting section in https://github.com/Netflix/asgard for tips on resolving issues.
 Support
 
 Send all the support questions to contact@kurianinc.us. E-Mail based support is available for free to get Asgard up and running for your AWS environment.
+
 Kurian, Inc. does additional customization of Asgard, ports Asgard to other operating systems and provides  Asgard based deployment solutions to our customers. Contact us using the info available at CONTACT  for engaging us on any such projects.
