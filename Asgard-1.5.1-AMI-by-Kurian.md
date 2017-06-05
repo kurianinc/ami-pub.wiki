@@ -6,7 +6,7 @@ Asgard is an open-source tool developed by Netflix to facilitate application dep
 
 - The AMI comes pre-installed with Asgard and the dependent tools required to run it.
 
-– The Asgard service running on the newly spun up EC2 instance will point to the to the AWS account is is configured to access.
+- The Asgard service running on the newly spun up EC2 instance will point to the to the AWS account is is configured to access.
 
 # How It Works
 
