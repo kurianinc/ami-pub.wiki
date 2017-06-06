@@ -27,9 +27,9 @@ The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun 
 - After the node is up and running fully, access the WordPress config page using url: http://NODE-IP/wp-admin/. -
 - Login as the pre-configured user ‘admin’. The password for this user is set as the instance id of the newly spun up EC2 node. Obtain that from the AWS EC2 console.
 - You can start adding content now, but, doing minor updates will make the site more secure and specific to your requirements:
---- After logging in, click on the Settings menu item on the left-pane to get to the site configuration page.
---- On the site configuration page,  update at least these items:
-> Site Title
+    - After logging in, click on the Settings menu item on the left-pane to get to the site configuration page.
+    - On the site configuration page,  update at least these items:
+> Site Title</br>
 > Email Address
 
 - Under the user admin menu, on the top-right corner, select Edit My Profile option, and, there update at least these items:
