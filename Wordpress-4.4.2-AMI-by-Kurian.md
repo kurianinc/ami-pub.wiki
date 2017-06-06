@@ -35,6 +35,9 @@ The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun 
 - Under the user admin menu, on the top-right corner, select Edit My Profile option, and, there update at least these items:
     - Password, using Reset Password button, if you like to change password from instance id.
     - Email
+- If you have to point the new instance to an existing IP address such as EIP, update the database using the script available at https://github.com/kurianinc/ami-pub/blob/master/wordpress/scripts/update-site-url.sh. Take a backup of database _wordpress_ before running this script.
+- If there are multiple network sites created already, and, the IP has to be updated as above, run the script for each network by changing the database names. Take a backup of database _wordpress_ before running this script.
+- It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address in the database.
 
 # Hosting Website on WordPress
 
