@@ -72,3 +72,8 @@ Following are the predefined users available when a node is provisioned:
 # Supported Platforms
 
 - [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
+- [Wordpress 4.4.2 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
+- [Wordpress 4.4.2 for RedHat Linux 7.2](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
+- [Wordpress 4.4.2 for Debian Linux 8 (jessie)](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
+- [Wordpress 4.4.2 for CentOS 7.2](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
+- [WordPress 4.4.2 for Ubuntu 14.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
