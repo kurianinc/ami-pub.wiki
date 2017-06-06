@@ -71,4 +71,4 @@ Following are the predefined users available when a node is provisioned:
 
 # Supported Platforms
 
-- [https://aws.amazon.com/marketplace/pp/B01DSZJCZW?qid=1496733826570&sr=0-17&ref_=srh_res_product_title](Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1)
+- [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
