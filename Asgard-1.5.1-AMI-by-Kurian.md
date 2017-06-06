@@ -26,13 +26,13 @@ Contact us if you require additional help to configure the Asgard instance to us
 
 Click on a platform related link below to start spinning up the EC2 node with pre-installed Asgard.
 
--  [Asgard-1.5.1 v2 for Debian 8 Linux](https://aws.amazon.com/marketplace/pp/B017SX1YC4)
-- [https://aws.amazon.com/marketplace/pp/B017SWBB5K] (Asgard-1.5.1 v2 for RedHat Linux 7.3)
-- [https://aws.amazon.com/marketplace/pp/B017BN7OWA] (Asgard-1.5.1 v2 for Amazon Linux)
-- [https://aws.amazon.com/marketplace/pp/B017XM0MT6] (Asgard-1.5.1 v2 for SUSE Linux 12)
-- [https://aws.amazon.com/marketplace/pp/B017SVUML0] (Asgard-1.5.1 v2 for Ubuntu Linux)
-- [https://aws.amazon.com/marketplace/pp/B017SWU7M8] (Asgard-1.5.1 v2 for Fedora Linux)
-- [https://aws.amazon.com/marketplace/pp/B01876K7BU] (Asgard-1.5.1 v2 for CentOS 7)
+- [Asgard-1.5.1 v2 for Debian 8 Linux](https://aws.amazon.com/marketplace/pp/B017SX1YC4)
+- [Asgard-1.5.1 v2 for RedHat Linux 7.3](https://aws.amazon.com/marketplace/pp/B017SWBB5K)
+- [Asgard-1.5.1 v2 for Amazon Linux](https://aws.amazon.com/marketplace/pp/B017BN7OWA)
+- [Asgard-1.5.1 v2 for SUSE Linux 12](https://aws.amazon.com/marketplace/pp/B017XM0MT6)
+- [Asgard-1.5.1 v2 for Ubuntu Linux](https://aws.amazon.com/marketplace/pp/B017SVUML0)
+- [Asgard-1.5.1 v2 for Fedora Linux](https://aws.amazon.com/marketplace/pp/B017SWU7M8)
+- [Asgard-1.5.1 v2 for CentOS 7](https://aws.amazon.com/marketplace/pp/B01876K7BU)
 
 If the OS platform you require is not listed here, contact us, we are open to release custom AMIs per request basis.
 
@@ -42,11 +42,11 @@ If the OS platform you require is not listed here, contact us, we are open to re
 - Spin up the EC2 instance using the Asgard AMI with the IAM role above assigned to it. 
 - Open inbound traffic on ports 22 and 8080, these network accesses must be very restrictive and shouldn’t be opened to Internet.
 - The Asgard UI will be available at http://ASGARD-EC2-INSTANCE:8080. But, this will not be pointing to your AWS accounts yet:
--- On the UI, check if all the EC2 node types that you need are listed and with correct data. If not, collect the missing data from various sources below:
-** http://www.ec2instances.info/
-** http://ec2pricing.iconara.info/
-** http://aws.amazon.com/ec2/pricing/
-** http://aws.amazon.com/ec2/instance-types/
+--- On the UI, check if all the EC2 node types that you need are listed and with correct data. If not, collect the missing data from various sources below:
+*** http://www.ec2instances.info/
+*** http://ec2pricing.iconara.info/
+*** http://aws.amazon.com/ec2/pricing/
+*** http://aws.amazon.com/ec2/instance-types/
 - ssh to the EC2 node as a user depending on the Linux distribution:
 “ec2-user” on Amazon Linux, SuSE Linux, and RedHat Linux versions,
 “centos” on Cent OS,
