@@ -2,4 +2,15 @@ Welcome to the documentation for AMIs released by Kurian in the AWS Marketplace!
 
 All the AMIs offered in the marketplace are documented here; click on the related product page below for details. If you need any additional info feel free to write to us at contact@kurianinc.us
 
+## AMIs Offered in AWS Marketplace
+
 [[Asgard|Asgard-1.5.1-AMI-by-Kurian]]
+
+## Support
+
+If you don't find adequate information to setup your environment using AMIs documented here, write to contact@kurianinc.us. 
+
+## Bugs, Feature Requests
+
+If you see any issues with the AMI products or want to request any new features, follow this link to file a ticket: https://github.com/kurianinc/ami-pub/issues
+
