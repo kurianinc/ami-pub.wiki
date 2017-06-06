@@ -43,10 +43,10 @@ If the OS platform you require is not listed here, contact us, we are open to re
 - Open inbound traffic on ports 22 and 8080, these network accesses must be very restrictive and shouldn’t be opened to Internet.
 - The Asgard UI will be available at http://ASGARD-EC2-INSTANCE:8080. But, this will not be pointing to your AWS accounts yet:
 -- On the UI, check if all the EC2 node types that you need are listed and with correct data. If not, collect the missing data from various sources below:
-* http://www.ec2instances.info/
-* http://ec2pricing.iconara.info/
-* http://aws.amazon.com/ec2/pricing/
-* http://aws.amazon.com/ec2/instance-types/
+** http://www.ec2instances.info/
+** http://ec2pricing.iconara.info/
+** http://aws.amazon.com/ec2/pricing/
+** http://aws.amazon.com/ec2/instance-types/
 - ssh to the EC2 node as a user depending on the Linux distribution:
 “ec2-user” on Amazon Linux, SuSE Linux, and RedHat Linux versions,
 “centos” on Cent OS,
@@ -59,7 +59,8 @@ If the OS platform you require is not listed here, contact us, we are open to re
 - Access the Asgard UI on the browser at http://ASGARD-EC2-INSTANCE:8080
 
 The configuration of the EC2 node and the Java settings depend on the number of objects defined in your AWS account. If you see out-of-memory exceptions in the Asgard or Tomcat log,  consider using a larger EC2 node and fine-tune Java and Tomcat settings based on the recommendations provided at https://github.com/Netflix/asgard
-Maintenance and Troubleshooting
+
+# Maintenance and Troubleshooting
 
 - Look at the Tomcat log for any startup or run-time issues at /opt/tomcat/logs/catalina.out
 - For Asgard specific issues look at /opt/tomcat/asgard.log
