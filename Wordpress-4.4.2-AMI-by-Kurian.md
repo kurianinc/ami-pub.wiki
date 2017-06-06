@@ -6,8 +6,8 @@ All the necessary software – WordPress, PHP, Apache and MySQL – that are nee
 
 # Features
 
-– The AMI  has WordPress pre-installed and configured, with the dependent applications.
-– After the EC2 node is spun up, you can readily login to the application and start adding content.
+- The AMI  has WordPress pre-installed and configured, with the dependent applications.
+- After the EC2 node is spun up, you can readily login to the application and start adding content.
 
 # How It Works
 
