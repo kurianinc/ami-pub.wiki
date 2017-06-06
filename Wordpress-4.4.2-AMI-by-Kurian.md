@@ -68,3 +68,7 @@ Following are the predefined users available when a node is provisioned:
 * CentOS: centos
 * Debian Linux: admin
 * Ubuntu: ubuntu
+
+# Supported Platforms
+
+- [https://aws.amazon.com/marketplace/pp/B01DSZJCZW?qid=1496733826570&sr=0-17&ref_=srh_res_product_title](Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1)
