@@ -29,12 +29,12 @@ The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun 
 - You can start adding content now, but, doing minor updates will make the site more secure and specific to your requirements:
     - After logging in, click on the Settings menu item on the left-pane to get to the site configuration page.
     - On the site configuration page,  update at least these items:
-> Site Title</br>
-> Email Address
+        - Site Title
+        - Email Address
 
 - Under the user admin menu, on the top-right corner, select Edit My Profile option, and, there update at least these items:
-> Password, using Reset Password button, if you like to change password from instance id.
-> Email
+    - Password, using Reset Password button, if you like to change password from instance id.
+    - Email
 
 # Hosting Website on WordPress
 
@@ -47,8 +47,8 @@ Though WordPress can be used in various ways to serve content, a simple web site
 
 - Look at the Apache error logs under /var/log/apache2/
 - The database info, including the password which is randomly generated, are available in the WordPress config file as below:
-> Ubuntu – /srv/www/wordpress/wp-config.php
-> Most of the other Linux platforms supported – /var/www/wordpress/wp-config.php
+    - Ubuntu – /srv/www/wordpress/wp-config.php
+    - Most of the other Linux platforms supported – /var/www/wordpress/wp-config.php
 
 We can configure your WordPress instance to meet specific requirements. Contact us with details to contact@kurianinc.us
 
@@ -56,7 +56,7 @@ We can configure your WordPress instance to meet specific requirements. Contact 
 
 The EC2 node can be accessed using any SSL based remote access clients on port 22, using the ssh key you have selected when the node is spun up.
 
-Following are the pre-defined users available when a node is provisioned:
+Following are the predefined users available when a node is provisioned:
 
 * Amazon Linux: ec2-user
 * Red Hat Linux: ec2-user
