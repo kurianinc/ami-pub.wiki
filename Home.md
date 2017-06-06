@@ -5,6 +5,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 ## AMIs Offered in AWS Marketplace
 
 [[Asgard|Asgard-1.5.1-AMI-by-Kurian]]
+[[Wordpress|Wordpress-4.4.2-AMI-by-Kurian]]
 
 ## Support
 
