@@ -27,14 +27,14 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-Jenkins-2.19.2 for Amazon Linux 2016.09.0
-Jenkins-2.46.1 for Amazon Linux 2017.03.0
-Jenkins-2.46.1 for CentOS 7
-Jenkins-2.46.1 for Red Hat Linux 7.3
-Jenkins-2.46.1 for Fedora 23
-Jenkins-2.46.2 for Debian 8 Jessie
-Jenkins-2.55.1 for SUSE Linux 12 SP2
-Jenkins-2.46.2 for Ubuntu 16.04
+[Jenkins-2.19.2 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B01MXMY5Z0)
+[Jenkins-2.46.1 for Amazon Linux 2017.03.0](https://aws.amazon.com/marketplace/pp/B072BN6ZC9)
+[Jenkins-2.46.1 for CentOS 7](https://aws.amazon.com/marketplace/pp/B071NSGP9T?qid=1494910469452)
+[Jenkins-2.46.1 for Red Hat Linux 7.3](https://aws.amazon.com/marketplace/pp/B072F7T2W7)
+[Jenkins-2.46.1 for Fedora 23](https://aws.amazon.com/marketplace/pp/B072F6XW3Y)
+[Jenkins-2.46.2 for Debian 8 Jessie](https://aws.amazon.com/marketplace/pp/B072PCPR7Q)
+[Jenkins-2.55.1 for SUSE Linux 12 SP2](https://aws.amazon.com/marketplace/pp/B072F75PP1)
+[Jenkins-2.46.2 for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B072BN77W4)
 
 AMIs for specific Jenkins and OS versions can be created upon request. Please contact contact@kurianinc.us with your requirements.
 
