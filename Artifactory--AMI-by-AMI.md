@@ -33,7 +33,7 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 - Bring Artifactory UI on the browser using url http://NODE-IP:8081/artifactory/
     - Login as user ‘admin’ with password ‘password’.
     - Immediately after you log in, change password  and update the email address of admin user to secure the application.
-- Follow steps available in Artifactory documentation to setup repositories for uploading binaries.
+- Follow steps available in [Artifactory documentation](https://www.jfrog.com/confluence/display/RTF/Configuring+Artifactory) to setup repositories for uploading binaries.
 
 # Maintenance and Troubleshooting
 
