@@ -22,9 +22,22 @@ Though the above steps are not very hard, it requires some technical skills to g
 
 The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun up from it will be usable from the get-go.
 
+# Supported Platforms
+
+Pick any one of the below Linux platforms to run your Wordpress instance. The links will take you to AWS Marketplace where you can subscribe the related AMI to spin up the EC2 instance.
+
+- [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
+- [Wordpress 4.4.2 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
+- [Wordpress 4.4.2 for RedHat Linux 7.2](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
+- [Wordpress 4.4.2 for Debian Linux 8 (jessie)](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
+- [Wordpress 4.4.2 for CentOS 7.2](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
+- [WordPress 4.4.2 for Ubuntu 14.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
+
+If Wordpress AMI for your favorite platform is not listed here, Kurian might be able to create that for you on demand. Contact us!
+
 # Configuration
 
-- After the node is up and running fully, access the WordPress config page using url: http://NODE-IP/wp-admin/. -
+- After the EC2 node is up and running fully, access the WordPress config page using url: http://NODE-IP/wp-admin/. 
 - Login as the pre-configured user ‘admin’. The password for this user is set as the instance id of the newly spun up EC2 node. Obtain that from the AWS EC2 console.
 - You can start adding content now, but, doing minor updates will make the site more secure and specific to your requirements:
     - After logging in, click on the Settings menu item on the left-pane to get to the site configuration page.
@@ -69,11 +82,4 @@ Following are the predefined users available when a node is provisioned:
 * Debian Linux: admin
 * Ubuntu: ubuntu
 
-# Supported Platforms
 
-- [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
-- [Wordpress 4.4.2 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
-- [Wordpress 4.4.2 for RedHat Linux 7.2](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
-- [Wordpress 4.4.2 for Debian Linux 8 (jessie)](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
-- [Wordpress 4.4.2 for CentOS 7.2](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
-- [WordPress 4.4.2 for Ubuntu 14.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
