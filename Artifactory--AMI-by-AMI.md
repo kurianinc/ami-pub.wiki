@@ -21,14 +21,14 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 
 # Platforms Supported
 
-[Artifactory OSS-5.0.0 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B07196KWMG)
+- [Artifactory OSS-5.0.0 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B07196KWMG)
 
 # Configuration
 
 - Spin up EC2 node using Kurian’s Artifactory OSS AMI, with ports 22 and 8081 open from the network(s) where the application will be accessed.
 - Access Artifactory UI using url: http://NODE-IP:8081/artifactory/ on a browser. Make sure that the UI displays fine on the browser. At this point you won’t be able to login as admin user because out-of-the-box password is scrambled for security reasons.
 - SSH into the EC2 node and run the following script to reset the admin password:
-- sudo /var/opt/jfrog/artifactory/etc/restore-admin-password.sh
+    - sudo /var/opt/jfrog/artifactory/etc/restore-admin-password.sh
 
 - Bring Artifactory UI on the browser using url http://NODE-IP:8081/artifactory/
     - Login as user ‘admin’ with password ‘password’.
