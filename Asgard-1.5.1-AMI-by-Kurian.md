@@ -26,13 +26,13 @@ Contact us if you require additional help to configure the Asgard instance to us
 
 Click on a platform related link below to start spinning up the EC2 node with pre-installed Asgard.
 
-- [Asgard-1.5.1 v2 for Debian 8 Linux](https://aws.amazon.com/marketplace/pp/B017SX1YC4)
-- [Asgard-1.5.1 v2 for RedHat Linux 7.3](https://aws.amazon.com/marketplace/pp/B017SWBB5K)
-- [Asgard-1.5.1 v2 for Amazon Linux](https://aws.amazon.com/marketplace/pp/B017BN7OWA)
-- [Asgard-1.5.1 v2 for SUSE Linux 12](https://aws.amazon.com/marketplace/pp/B017XM0MT6)
-- [Asgard-1.5.1 v2 for Ubuntu Linux](https://aws.amazon.com/marketplace/pp/B017SVUML0)
-- [Asgard-1.5.1 v2 for Fedora Linux](https://aws.amazon.com/marketplace/pp/B017SWU7M8)
-- [Asgard-1.5.1 v2 for CentOS 7](https://aws.amazon.com/marketplace/pp/B01876K7BU)
+- [Asgard-1.5.1 v2 for Debian 8 Linux](https://aws.amazon.com/marketplace/pp/B017SX1YC4/ref=_ptnr_amidoc_github)
+- [Asgard-1.5.1 v2 for RedHat Linux 7.3](https://aws.amazon.com/marketplace/pp/B017SWBB5K/ref=_ptnr_amidoc_github)
+- [Asgard-1.5.1 v2 for Amazon Linux](https://aws.amazon.com/marketplace/pp/B017BN7OWA/ref=_ptnr_amidoc_github)
+- [Asgard-1.5.1 v2 for SUSE Linux 12](https://aws.amazon.com/marketplace/pp/B017XM0MT6/ref=_ptnr_amidoc_github)
+- [Asgard-1.5.1 v2 for Ubuntu Linux](https://aws.amazon.com/marketplace/pp/B017SVUML0/ref=_ptnr_amidoc_github)
+- [Asgard-1.5.1 v2 for Fedora Linux](https://aws.amazon.com/marketplace/pp/B017SWU7M8/ref=_ptnr_amidoc_github)
+- [Asgard-1.5.1 v2 for CentOS 7](https://aws.amazon.com/marketplace/pp/B01876K7BU/ref=_ptnr_amidoc_github)
 
 If the OS platform you require is not listed here, contact us, we are open to release custom AMIs per request basis.
 
