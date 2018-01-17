@@ -27,7 +27,7 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Jenkins-2.19.2 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B01MXMY5Z0/ref=_ptnr_amidoc_github)
+- [Jenkins-2.19.2 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B01MXMY5Z0/ref_=_ptnr_amidoc_github)
 - [Jenkins-2.46.1 for Amazon Linux 2017.03.0](https://aws.amazon.com/marketplace/pp/B072BN6ZC9/ref=_ptnr_amidoc_github)
 - [Jenkins-2.46.1 for CentOS 7](https://aws.amazon.com/marketplace/pp/B071NSGP9T/ref=_ptnr_amidoc_github)
 - [Jenkins-2.46.1 for Red Hat Linux 7.3](https://aws.amazon.com/marketplace/pp/B072F7T2W7/ref=_ptnr_amidoc_github)
