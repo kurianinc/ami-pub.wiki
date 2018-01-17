@@ -21,7 +21,7 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 
 # Platforms Supported
 
-- [Artifactory OSS-5.0.0 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B07196KWMG)
+- [Artifactory OSS-5.0.0 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B07196KWMG/ref=_ptnr_amidoc_github)
 
 # Configuration
 
