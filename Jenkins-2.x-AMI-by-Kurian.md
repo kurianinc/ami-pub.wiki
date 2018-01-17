@@ -46,6 +46,12 @@ AMIs for specific Jenkins and OS versions can be created upon request. Please co
 - Login as user ‘admin’. Change admin password soon after you login.
 - Rest of the configuration steps are application specific and refer product documentation for details.
 
+# Upgrade
+
+An existing Jenkins instance can be migrated to a Jenkins instance spun up from latest version of AMI. Usually that is performed by syncing the JENKINS_HOME directory from old instance to the new instance. However, a specific case of migration can be different and please consult the Jenkins documentation for that.
+
+For help, contact us by email with details of your migration scenario.
+
 # Maintenance and Troubleshooting
 
 Kurian can help with configuring Jenkins for your specific needs. Contact us with details to contact@kurianinc.us
