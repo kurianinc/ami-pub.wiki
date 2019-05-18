@@ -9,6 +9,20 @@ All the necessary software – WordPress, PHP, Apache and database (MariaDB) tha
 - The AMI  has WordPress pre-installed and configured, with the dependent applications.
 - After the EC2 node is spun up, you can readily login to the application and start adding content.
 
+# Supporting Software
+
+## Amazon Linux  2018.03.0
+- MariaDB 5.6
+- Apache v??
+- PHP v??
+- sendmail v??
+
+## Amazon Linux2
+- MariaDB 5.6
+- Apache v??
+- PHP v??
+- sendmail v??
+
 # How It Works
 
 WordPress is a PHP application that runs on Apache HTTP server and uses MySQL as the database. If you have to manually install WordPress, following steps have to be done:
