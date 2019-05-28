@@ -12,10 +12,10 @@ All the necessary software – WordPress, PHP, Apache and database (MariaDB) tha
 # Supporting Software
 
 ## Amazon Linux  2018.03.0
-- MariaDB 5.6
-- Apache v??
-- PHP v??
-- sendmail v??
+- MariaDB 5.5.64
+- Apache 2.4.39
+- PHP 5.6.40
+- sendmail 8.14.4
 
 ## Amazon Linux2
 - MariaDB 5.6
