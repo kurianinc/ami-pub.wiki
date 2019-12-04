@@ -8,6 +8,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[Asgard|Asgard-1.5.1-AMI-by-Kurian]]
 - [[Jenkins|Jenkins-2.x-AMI-by-Kurian]]
 - [[Wordpress|Wordpress-4.4.2-AMI-by-Kurian]]
+- [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 
 ## Support
 
