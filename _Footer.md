@@ -1,1 +1,1 @@
-© 2015-2017 Kurian, Inc. All Rights Reserved.
+© 2015-2019 Kurian, Inc. All Rights Reserved.
