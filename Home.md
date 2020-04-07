@@ -2,13 +2,14 @@ Welcome to the documentation for AMIs released by Kurian in the AWS Marketplace!
 
 All the AMIs offered in the marketplace are documented here; click on the related product page below for details. If you need any additional info feel free to write to us at contact@kurianinc.us
 
-## AMIs Offered in AWS Marketplace
+## Kurian AMIs in AWS Marketplace
 
-- [[Artifactory|Artifactory-5.0.0-AMI-by-Kurian]]
-- [[Asgard|Asgard-1.5.1-AMI-by-Kurian]]
 - [[Jenkins|Jenkins-2.x-AMI-by-Kurian]]
 - [[Wordpress|Wordpress-4.4.2-AMI-by-Kurian]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
+- [[DevOps Desk|DevOps Desk]]
+- [[Artifactory|Artifactory-5.0.0-AMI-by-Kurian]] -- End of life
+- [[Asgard|Asgard-1.5.1-AMI-by-Kurian]] -- End of life
 
 ## Support
 
