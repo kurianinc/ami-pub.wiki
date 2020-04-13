@@ -1,12 +1,12 @@
 # Nagios Core Server
 
-Nagios is a popular, open-source infrastructure and networking tool. It is a flexible monitoring that can easily be extended to support database, platform and application monitoring. The Kurian's version of AMI also provides many plugins that are available out of the box.
+Nagios is a popular, open-source infrastructure and networking monitoring platform. It is a flexible monitoring platform that can easily be extended to support database, platform and application monitoring also. The Kurian's version of AMI provides many plugins as well that are included on the AMI.
 
-The Kurian's Nagios Server AMI contains Nagios Core 4 and the out of the box plugins.
+The Kurian's Nagios Core Server AMI contains Nagios Core 4 and the out of the box plugins.
 
-To install Nagios server the application code has to be built and supporting software like Apache, PHP and Perl must be installed. This secured AMI is baked with an installed version of Nagios Core with a nagiosadmin password tied to the instance id.
+To install Nagios server the application code has to be built and supporting software like Apache, PHP and Perl be installed. This secured AMI is baked in with an installed version of Nagios Core, and,  the nagiosadmin password is tied to the EC2 instance id.
 
-The Nagios Core version currently supported on the AMI is 4.4.5.
+The Nagios Core version supported on the AMI is 4.4.5.
 
 Look up more information on Nagios Core [here](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/toc.html).
 
