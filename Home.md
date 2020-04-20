@@ -4,7 +4,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 
 ## Kurian AMIs in AWS Marketplace
 
-- [[Jenkins|Jenkins-2.x-AMI-by-Kurian]]
+- [[Jenkins Automation Server|Jenkins-2.x-AMI-by-Kurian]]
 - [[Wordpress|Wordpress-4.4.2-AMI-by-Kurian]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk|DevOps Desk]]
