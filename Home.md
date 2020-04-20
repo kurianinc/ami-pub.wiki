@@ -8,7 +8,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[Wordpress|Wordpress-4.4.2-AMI-by-Kurian]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk|DevOps Desk]]
-- [[Nagios Server|Nagios Server]]
+- [[Nagios Server|Nagios-Core-Server-4.x]]
 - [[Artifactory|Artifactory-5.0.0-AMI-by-Kurian]] -- End of life
 - [[Asgard|Asgard-1.5.1-AMI-by-Kurian]] -- End of life
 
