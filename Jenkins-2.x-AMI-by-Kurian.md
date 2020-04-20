@@ -1,23 +1,37 @@
 # Jenkins Automation Server
 
-Jenkins has been used for various DevOps automation tasks mainly build, CI/CD and deployment
+Jenkins has been used mainly for building CI/CD pipelines. However, it is served as a hub of DevOps automation tasks that include running of self-service infrastructure provisioning tasks and scheduled tasks that need to maintain an environment.
 
-When an AWS EC2 node is spun up using Kurian’s Jenkins AMI, Jenkins automation server is up & running and fully functional, with all the important plugins, latest version of JDK and C/C++ compilers. You can start setting up build jobs on the preconfigured Jenkins CI platform right away.
+When an AWS EC2 node is spun up using Kurian’s Jenkins AMI, Jenkins Automation Server is up & running, and, it's fully functional with following additional software that are needed to build CI/CD pipelines and to roll out automation projects: 
+ * Major Jenkins plugins 
+ * Compilers Open JDK 8 and C/C++
+ * Python 2.7 and 3.x
+ * Ansible
+ * Node.js
+ * AWS CLI
+ * kubectl
+ * Maven
+ * Gradle
+ * Git Client
 
-All the necessary dependent software, mainly OpenJDK, have been baked into the AMI, pre-installed and configured.
+At the same time, the Jenkins setup is not altered from official installation guidelines so you don't need to deal with a custom setup for building on the platform provided by this AMI.
+
+Note: For all the listed applications and features to be available select the latest version of the AMI.
 
 # Features
 
-- The AMI  has latest Jenkins Continuous Integration platform pre-installed and configured, with the dependent applications.
+- The AMI has latest Jenkins Continuous Integration/Continuous Deployment (CI/CD) platform pre-installed and configured, with the dependent plugins and applications.
 - The AMI has all the important plugins preinstalled.
-- The AMI has Oracle JDK 1.8, gcc and g++ compilers, and AWS CLI preinstalled.
+- The AMI has Open JDK 1.8, gcc and g++ compilers, and AWS CLI preinstalled.
 
 # How It Works
 
 Jenkins is a Java based application and usual steps are the following, but, it can differ depending on the target OS platform:
 
-- Install OpenJDK.
+- Install Open JDK.
 - Install Jenkins package.
+- Install Jenkins plugins.
+- Install and configure applications that are needed for building CI/CD pipelines.
 
 Though the above steps are not very hard, it requires some technical skills to get everything right for Jenkins to be up and running. Also, it requires many plugins to be usable in a real-life development environment.
 
