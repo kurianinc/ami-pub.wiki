@@ -41,14 +41,18 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Jenkins-2.19.2 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B01MXMY5Z0/ref=_ptnr_amidoc_github)
-- [Jenkins-2.46.1 for Amazon Linux 2017.03.0](https://aws.amazon.com/marketplace/pp/B072JHMYGB/ref=_ptnr_amidoc_github)
+## Latest Releases
+
+## Older Releases
 - [Jenkins-2.46.1 for CentOS 7](https://aws.amazon.com/marketplace/pp/B071J97823/ref=_ptnr_amidoc_github)
-- [Jenkins-2.46.1 for Red Hat Linux 7.3](https://aws.amazon.com/marketplace/pp/B071FPCBTZ/ref=_ptnr_amidoc_github)
-- [Jenkins-2.46.1 for Fedora 23](https://aws.amazon.com/marketplace/pp/B072M3G9PK/ref=_ptnr_amidoc_github)
-- [Jenkins-2.46.2 for Debian 8 Jessie](https://aws.amazon.com/marketplace/pp/B071FPC4TW/ref=_ptnr_amidoc_github)
-- [Jenkins-2.55.1 for SUSE Linux 12 SP2](https://aws.amazon.com/marketplace/pp/B072F75PP1/ref_=_ptnr_amidoc_github)
-- [Jenkins-2.46.2 for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B072PZVZFF/ref=_ptnr_amidoc_github)
+- [Jenkins-2.46.1 for Amazon Linux 2017.03.0](https://aws.amazon.com/marketplace/pp/B072JHMYGB/ref=_ptnr_amidoc_github)
+
+- [Jenkins-2.19.2 for Amazon Linux 2016.09.0](https://aws.amazon.com/marketplace/pp/B01MXMY5Z0/ref=_ptnr_amidoc_github) -- Discontinued.
+- [Jenkins-2.46.1 for Red Hat Linux 7.3](https://aws.amazon.com/marketplace/pp/B071FPCBTZ/ref=_ptnr_amidoc_github) -- Discontinued.
+- [Jenkins-2.46.1 for Fedora 23](https://aws.amazon.com/marketplace/pp/B072M3G9PK/ref=_ptnr_amidoc_github) -- Discontinued.
+- [Jenkins-2.46.2 for Debian 8 Jessie](https://aws.amazon.com/marketplace/pp/B071FPC4TW/ref=_ptnr_amidoc_github) -- Discontinued.
+- [Jenkins-2.55.1 for SUSE Linux 12 SP2](https://aws.amazon.com/marketplace/pp/B072F75PP1/ref_=_ptnr_amidoc_github) -- Discontinued.
+- [Jenkins-2.46.2 for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B072PZVZFF/ref=_ptnr_amidoc_github) -- Discontinued.
 
 AMIs for specific Jenkins and OS versions can be created upon request. Please contact contact@kurianinc.us with your requirements.
 
