@@ -1,8 +1,8 @@
 # Jenkins Automation Server
 
-Jenkins has been used mainly for building CI/CD pipelines. However, it is served as a hub of DevOps automation tasks that include running of self-service infrastructure provisioning tasks and scheduled tasks that need to maintain an environment.
+Jenkins is mainly used for setting up automated software builds and building CI/CD pipelines in a software development organization. However, it can also be used as a general purpose DevOps automation platform where various automation, provisioning and system maintenance tasks can be hosted and orchestrated from.
 
-When an AWS EC2 node is spun up using Kurian’s Jenkins AMI, Jenkins Automation Server is up & running, and, it's fully functional with following additional software that are needed to build CI/CD pipelines and to roll out automation projects: 
+When you spin up an AWS EC2 node from Kurian’s Jenkins Server AMI, Jenkins Automation Server is up and running, and fully functional. It also comes with additional tools commonly found in a DevOps toolchain that are needed to roll out various automation projects. They include: 
  * Major Jenkins plugins 
  * Compilers Open JDK 8 and C/C++
  * Python 2.7 and 3.x
@@ -14,7 +14,7 @@ When an AWS EC2 node is spun up using Kurian’s Jenkins AMI, Jenkins Automation
  * Gradle
  * Git Client
 
-At the same time, the Jenkins setup is not altered from official installation guidelines so you don't need to deal with a custom setup for building on the platform provided by this AMI.
+At the same time, the Jenkins setup is not altered from official installation guidelines so you don't need to deal with a custom Jenkins setup for building on the baseline platform provided by this AMI.
 
 Note: For all the listed applications and features to be available select the latest version of the AMI.
 
