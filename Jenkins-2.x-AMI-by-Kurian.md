@@ -54,7 +54,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Jenkins-2.55.1 for SUSE Linux 12 SP2](https://aws.amazon.com/marketplace/pp/B072F75PP1/ref_=_ptnr_amidoc_github) -- Discontinued.
 - [Jenkins-2.46.2 for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B072PZVZFF/ref=_ptnr_amidoc_github) -- Discontinued.
 
-# Unsupported AMI Platforms
+# Unsupported Platforms & Configurations
 
 Kurian releases latest versions of the software on popular Linux distributions. If you need a configuration that is not available currently in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
 - Name of Software to be on the AMI with version numbers.
