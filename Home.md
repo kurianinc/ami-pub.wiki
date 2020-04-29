@@ -9,8 +9,8 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
-- [[Artifactory|Artifactory-5.0.0-AMI-by-Kurian]] -- End of life
 - [[Asgard|Asgard-1.5.1-AMI-by-Kurian]] -- End of life
+- [[CentOS 8|CentOS-8-by-Kurian]] -- End of life
 
 ## Support
 
