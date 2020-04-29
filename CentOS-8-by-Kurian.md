@@ -1,6 +1,6 @@
 # CentOS 8
 
-An official CentOS AMI is yet to be released. This AMI created by Kurian is based on official ISO image. All CentOS 8 based AMIs released by Kurian are based on this AMI.
+An official CentOS AMI is yet to be released. This AMI created by Kurian is based on an official ISO image. All CentOS 8 based AMIs released by Kurian are based on this AMI.
 
 # Features
 
