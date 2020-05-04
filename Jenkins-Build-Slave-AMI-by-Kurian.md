@@ -12,6 +12,7 @@ The Kurian Jenkins slave AMI is preloaded with most of the popular tools that ar
  * C/C++ compilers
  * Go compiler
  * Python 2.7 and 3.x
+ * Docker
  * Node.js
  * Ansible
  * AWS CLI
@@ -60,6 +61,9 @@ A recent version of Ansible is available on the AMI. To the see the installed ve
 
 ## AWS CLI
 The AWS CLI command `aws` can be accessed as `aws` or `/usr/local/bin/aws` depending on the Linux distribution.
+
+## Docker
+The latest, stable version of Docker is available on the AMI for Docker based builds.
 
 ## kubectl
 A recent version of the `kubectl` command-line tool is installed for Jenkins jobs that need to access Kubernetes clusters.
@@ -122,11 +126,12 @@ This allows the agent running on a slave node to be connected to the Jenkins mas
 ![](https://kurian-marketplace-products.s3-us-west-2.amazonaws.com/jenkins-slave-config-jnlp-1.png)
 
 - SSH into the slave node and as user `jenkins`:
-`$ cd /var/jenkins
+```
+$ cd /var/jenkins
 $ curl http://JENKINS-SERVER-IP:8080/jnlpJars/agent.jar -o agent.jar
 $ echo SECRET > SECRET-FILE
 $ java -jar /var/jenkins/agent.jar -jnlpUrl http://JENKINS-SERVER-IP:8080/computer/NODE-NAME/slave-agent.jnlp -secret @/var/jenkins/SECRET-FILE -workDir "/var/jenkins"
-`
+```
 Verify that the agent is able to connect to Jenkins server successfully. To run the agent process on the slave node `agent.jar` can be run as a background process as follows:
 `$ nohup java -jar /var/jenkins/agent.jar -jnlpUrl http://JENKINS-SERVER-IP:8080/computer/NODE-NAME/slave-agent.jnlp -secret @/var/jenkins/SECRET-FILE -workDir "/var/jenkins" &`
 
