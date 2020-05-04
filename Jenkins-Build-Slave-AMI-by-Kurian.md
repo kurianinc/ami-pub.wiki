@@ -133,7 +133,9 @@ $ echo SECRET > SECRET-FILE
 $ java -jar /var/jenkins/agent.jar -jnlpUrl http://JENKINS-SERVER-IP:8080/computer/NODE-NAME/slave-agent.jnlp -secret @/var/jenkins/SECRET-FILE -workDir "/var/jenkins"
 ```
 Verify that the agent is able to connect to Jenkins server successfully. To run the agent process on the slave node `agent.jar` can be run as a background process as follows:
-`$ nohup java -jar /var/jenkins/agent.jar -jnlpUrl http://JENKINS-SERVER-IP:8080/computer/NODE-NAME/slave-agent.jnlp -secret @/var/jenkins/SECRET-FILE -workDir "/var/jenkins" &`
+```
+$ nohup java -jar /var/jenkins/agent.jar -jnlpUrl http://JENKINS-SERVER-IP:8080/computer/NODE-NAME/slave-agent.jnlp -secret @/var/jenkins/SECRET-FILE -workDir "/var/jenkins" &
+```
 
 ## Automatically provisioned build nodes using Amazon EC2 plugin
 For detailed steps, refer this official documentation: https://plugins.jenkins.io/ec2/. Make sure that it's installed on the Jenkins server. This plugin is preinstalled in Kurian's Jenkins Server AMIs.
