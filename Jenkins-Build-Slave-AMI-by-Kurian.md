@@ -154,7 +154,10 @@ echo "PUBLIC-KEY" >> ~jenkins/.ssh/authorized_keys
 chown jenkins:jenkins ~jenkins/.ssh/authorized_keys
 chmod 600 ~jenkins/.ssh/authorized_keys
 ```
-Note: Replace `PUBLIC-KEY` with actual content of the public key.
+Notes: 
+- Replace `PUBLIC-KEY` with actual content of the public key.
+- Security groups for slave hosts must be configured to open the network inbound connection from Jenkins server.
+- Remote SSH access for `jenkins` user on the slave nodes must be ensured, such as configuring SELINUX settings on Red Hat Linux distributions.
 
 - `Connection Strategy` would depend on how the network access between Jenkins server host and the slave node is provisioned. The best practice is using `Private IP` as that is more secure.
 
