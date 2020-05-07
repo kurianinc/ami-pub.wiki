@@ -151,6 +151,8 @@ These are the important points to note:
 ```
 #!/bin/bash
 echo "PUBLIC-KEY" >> ~jenkins/.ssh/authorized_keys
+chown jenkins:jenkins ~jenkins/.ssh/authorized_keys
+chmod 600 ~jenkins/.ssh/authorized_keys
 ```
 Note: Replace `PUBLIC-KEY` with actual content of the public key.
 
