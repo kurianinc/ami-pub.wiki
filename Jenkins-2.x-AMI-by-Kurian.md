@@ -42,19 +42,19 @@ The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spu
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
 ## Latest Releases
-- [Jenkins Automation Server 2.233 for Ubuntu 16.04] (https://aws.amazon.com/marketplace/pp/B087XYGW9T?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for Ubuntu 18.04] (https://aws.amazon.com/marketplace/pp/B087XD6GV6?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for CentOS 7.x] (https://aws.amazon.com/marketplace/pp/B087KKKD4G?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for CentOS 8.x] (https://aws.amazon.com/marketplace/pp/B088KRDVCJ?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for RHEL 7.x] (https://aws.amazon.com/marketplace/pp/B087GXLZ5S?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for RHEL 8.x] (https://aws.amazon.com/marketplace/pp/B087XVGKNF?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for Fedora 31] (https://aws.amazon.com/marketplace/pp/B087GWDZZ6?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for Amazon Linux 2018] (https://aws.amazon.com/marketplace/pp/B087XC46VM?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for Amazon Linux 2] (https://aws.amazon.com/marketplace/pp/B087XCWY7M?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for openSUSE Linux 15] (https://aws.amazon.com/marketplace/pp/B0881VC3WV?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for SUSE Linux 12] (https://aws.amazon.com/marketplace/pp/B087XCBFH6?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for SUSE Linux 15] (https://aws.amazon.com/marketplace/pp/B087XWNRZG?ref=_ptnr_amidoc_github)
-- [Jenkins Automation Server 2.233 for Debian 10] (https://aws.amazon.com/marketplace/pp/B087XDGMP3?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B087XYGW9T?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B087XD6GV6?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for CentOS 7.x](https://aws.amazon.com/marketplace/pp/B087KKKD4G?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for CentOS 8.x](https://aws.amazon.com/marketplace/pp/B088KRDVCJ?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for RHEL 7.x](https://aws.amazon.com/marketplace/pp/B087GXLZ5S?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for RHEL 8.x](https://aws.amazon.com/marketplace/pp/B087XVGKNF?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for Fedora 31](https://aws.amazon.com/marketplace/pp/B087GWDZZ6?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B087XC46VM?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B087XCWY7M?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for openSUSE Linux 15](https://aws.amazon.com/marketplace/pp/B0881VC3WV?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for SUSE Linux 12](https://aws.amazon.com/marketplace/pp/B087XCBFH6?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for SUSE Linux 15](https://aws.amazon.com/marketplace/pp/B087XWNRZG?ref=_ptnr_amidoc_github)
+- [Jenkins Automation Server 2.233 for Debian 10](https://aws.amazon.com/marketplace/pp/B087XDGMP3?ref=_ptnr_amidoc_github)
 
 ## Older Releases
 - [Jenkins-2.46.1 for CentOS 7](https://aws.amazon.com/marketplace/pp/B071J97823/ref=_ptnr_amidoc_github)
