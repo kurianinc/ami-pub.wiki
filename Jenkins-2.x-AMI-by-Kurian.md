@@ -37,6 +37,8 @@ Though the above steps are not very hard, it requires some technical skills to g
 
 The Kurian’s AMI comes with  all the above steps baked in, so the EC2 node spun up from it will be usable from the get-go.
 
+Build slaves can be integrated with these servers to provision scalable build, CI/CD or automation infrastructure. Kurian provides fully configured [build slave AMIs](https://github.com/kurianinc/ami-pub/wiki/Jenkins-Build-Slave-AMI-by-Kurian) to meet most of the common build requirements.  
+
 # Supported Platforms
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
