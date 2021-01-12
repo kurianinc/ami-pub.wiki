@@ -1,3 +1,4 @@
+
 # WordPress AMI
 
 When an AWS EC2 node is spun up using Kurian’s WordPress AMI, the popular blog platform is  fully functional and you can start blogging right away.
@@ -23,16 +24,22 @@ Though the above steps are not very hard, it requires some technical skills to g
 The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun up from it will be usable from the get-go.
 
 # Version 5.6
+- Wordpress running on open-source MariaDB, fully compatible with MySQL.
+- Hardened database.
+- PHP 7 and Apache 2.x
+
 ## Supported Platforms
 
 Pick any one of the below Linux platforms to run your Wordpress instance. The links will take you to AWS Marketplace where you can subscribe the related AMI to spin up the EC2 instance.
 
-- [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
-- [Wordpress 4.4.2 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
-- [Wordpress 4.4.2 for RedHat Linux 7.2](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
-- [Wordpress 4.4.2 for Debian Linux 8 (jessie)](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
-- [Wordpress 4.4.2 for CentOS 7.2](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
-- [WordPress 4.4.2 for Ubuntu 14.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
+- [Wordpress 5.6 for RedHat Enterprise Linux 7.9]()
+- [Wordpress 5.6 for RedHat Enterprise Linux 8.3]()
+- [Wordpress 5.6 for Ubuntu 16.04]()
+- [Wordpress 5.6 for Ubuntu 18.04]()
+- [Wordpress 5.6 for Ubuntu 20.04]()
+- [Wordpress 5.6 for CentOS 7.9]()
+- [Wordpress 5.6 for Debian 10]()
+- [Wordpress 5.6 for Amazon Linux 2]()
 
 If Wordpress AMI for your favorite platform is not listed here, Kurian might be able to create that for you on demand. Contact us!
 
@@ -51,8 +58,7 @@ If Wordpress AMI for your favorite platform is not listed here, Kurian might be 
     - Email
 - If you have to point the new instance to an existing IP address such as EIP, update the database using the script available at https://github.com/kurianinc/ami-pub/blob/master/wordpress/scripts/update-site-url.sh. Take a backup of database _wordpress_ before running this script.
 - If there are multiple network sites created already, and, the IP has to be updated as above, run the script for each network by changing the database names. Take a backup of database _wordpress_ before running this script.
-- It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address in the database.
-
+- It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address hardcoded in the database.
 
 # Versions 5.2 and lower
 
@@ -60,12 +66,14 @@ If Wordpress AMI for your favorite platform is not listed here, Kurian might be 
 
 Pick any one of the below Linux platforms to run your Wordpress instance. The links will take you to AWS Marketplace where you can subscribe the related AMI to spin up the EC2 instance.
 
-- [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
-- [Wordpress 4.4.2 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
-- [Wordpress 4.4.2 for RedHat Linux 7.2](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
-- [Wordpress 4.4.2 for Debian Linux 8 (jessie)](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
-- [Wordpress 4.4.2 for CentOS 7.2](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
-- [WordPress 4.4.2 for Ubuntu 14.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
+- [WordPress 5.2 for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B01DSXE5I8)
+
+- [Wordpress 4.9.1 for SuSE Linux Enterprise Server 12 SP3](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
+- [Wordpress 4.9.1 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
+- [Wordpress 4.9.1 for RedHat Linux 7.4](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
+- [Wordpress 4.9.1 for Debian Linux 8](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
+- [Wordpress 4.9.1 for CentOS 7.4](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
+- [WordPress 4.9.1 for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
 
 If Wordpress AMI for your favorite platform is not listed here, Kurian might be able to create that for you on demand. Contact us!
 
