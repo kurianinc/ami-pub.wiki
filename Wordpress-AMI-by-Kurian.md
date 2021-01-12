@@ -12,16 +12,7 @@ All the necessary software – WordPress, PHP, Apache and MySQL/MariaDB – that
 
 # How It Works
 
-WordPress is a PHP application that runs on Apache HTTP server and uses MySQL or MariaDB as the database. If you have to manually install WordPress, following steps have to be done:
-- Install Apache web server
-- Install PHP and dependent libraries that are needed to connect to MySQL or MariaDB database.
-- Install and configure MySQL or MariaDB database
-- Install WordPress and configure Apache for WordPress to run on it.
-- Configure WordPress.
-
-Though the above steps are not very hard, it requires some technical skills to get everything right for WordPress to be up and running.
-
-The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun up from it will be usable from the get-go.
+WordPress is a PHP application that runs on Apache HTTP server and uses MySQL or MariaDB as the database. If you have to manually install WordPress there are multiple steps involved. The Wordpress AMI comes with all the software and configurations baked in, so the EC2 node spun up from it will be usable from the get-go.
 
 # Version 5.6
 - Wordpress running on open-source MariaDB, fully compatible with MySQL.
@@ -61,6 +52,7 @@ If Wordpress AMI for your favorite platform is not listed here, Kurian might be 
 - It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address hardcoded in the database.
 
 # Versions 5.2 and lower
+These legacy versions are marked for EOL. You are recommended to upgrade to the latest AMI.
 
 ## Supported Platforms
 
