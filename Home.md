@@ -8,7 +8,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[Jenkins Build Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
 - [[MariaDB RDBMS|MariaDB-RDBMS]]
 - [[LAMP Stack|LAMP-Stack]]
-- [[Wordpress|Wordpress-4.4.2-AMI-by-Kurian]]
+- [[Wordpress|Wordpress-AMI]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
