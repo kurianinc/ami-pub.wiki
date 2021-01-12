@@ -2,7 +2,7 @@
 
 When an AWS EC2 node is spun up using Kurian’s WordPress AMI, the popular blog platform is  fully functional and you can start blogging right away.
 
-All the necessary software – WordPress, PHP, Apache and MySQL – that are needed to run WordPress, have been baked into the AMI, pre-installed and configured.
+All the necessary software – WordPress, PHP, Apache and MySQL/MariaDB – that are needed to run WordPress, have been baked into the AMI, pre-installed and configured.
 
 # Features
 
@@ -11,10 +11,10 @@ All the necessary software – WordPress, PHP, Apache and MySQL – that are nee
 
 # How It Works
 
-WordPress is a PHP application that runs on Apache HTTP server and uses MySQL as the database. If you have to manually install WordPress, following steps have to be done:
+WordPress is a PHP application that runs on Apache HTTP server and uses MySQL or MariaDB as the database. If you have to manually install WordPress, following steps have to be done:
 - Install Apache web server
-- Install PHP and dependent libraries that are needed to connect to MySQL database.
-- Install and configure MySQL database
+- Install PHP and dependent libraries that are needed to connect to MySQL or MariaDB database.
+- Install and configure MySQL or MariaDB database
 - Install WordPress and configure Apache for WordPress to run on it.
 - Configure WordPress.
 
@@ -22,7 +22,8 @@ Though the above steps are not very hard, it requires some technical skills to g
 
 The Wordpress AMI comes with all the above steps baked in, so the EC2 node spun up from it will be usable from the get-go.
 
-# Supported Platforms
+# Version 5.6
+## Supported Platforms
 
 Pick any one of the below Linux platforms to run your Wordpress instance. The links will take you to AWS Marketplace where you can subscribe the related AMI to spin up the EC2 instance.
 
@@ -35,7 +36,7 @@ Pick any one of the below Linux platforms to run your Wordpress instance. The li
 
 If Wordpress AMI for your favorite platform is not listed here, Kurian might be able to create that for you on demand. Contact us!
 
-# Configuration
+## Configuration
 
 - After the EC2 node is up and running fully, access the WordPress config page using url: http://NODE-IP/wp-admin/. 
 - Login as the pre-configured user ‘admin’. The password for this user is set as the instance id of the newly spun up EC2 node. Obtain that from the AWS EC2 console.
@@ -51,6 +52,40 @@ If Wordpress AMI for your favorite platform is not listed here, Kurian might be 
 - If you have to point the new instance to an existing IP address such as EIP, update the database using the script available at https://github.com/kurianinc/ami-pub/blob/master/wordpress/scripts/update-site-url.sh. Take a backup of database _wordpress_ before running this script.
 - If there are multiple network sites created already, and, the IP has to be updated as above, run the script for each network by changing the database names. Take a backup of database _wordpress_ before running this script.
 - It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address in the database.
+
+
+# Versions 5.2 and lower
+
+## Supported Platforms
+
+Pick any one of the below Linux platforms to run your Wordpress instance. The links will take you to AWS Marketplace where you can subscribe the related AMI to spin up the EC2 instance.
+
+- [Wordpress 4.4.2 for SuSE Linux Enterprise Server 12 SP1](https://aws.amazon.com/marketplace/pp/B01DSZJCZW)
+- [Wordpress 4.4.2 for Fedora Linux 23](https://aws.amazon.com/marketplace/pp/B01DSZAJHM)
+- [Wordpress 4.4.2 for RedHat Linux 7.2](https://aws.amazon.com/marketplace/pp/B01DSZAECC)
+- [Wordpress 4.4.2 for Debian Linux 8 (jessie)](https://aws.amazon.com/marketplace/pp/B01DSZ2542)
+- [Wordpress 4.4.2 for CentOS 7.2](https://aws.amazon.com/marketplace/pp/B01DSYI6BY)
+- [WordPress 4.4.2 for Ubuntu 14.04](https://aws.amazon.com/marketplace/pp/B01CYGU5LQ)
+
+If Wordpress AMI for your favorite platform is not listed here, Kurian might be able to create that for you on demand. Contact us!
+
+## Configuration
+
+- After the EC2 node is up and running fully, access the WordPress config page using url: http://NODE-IP/wp-admin/. 
+- Login as the pre-configured user ‘admin’. The password for this user is set as the instance id of the newly spun up EC2 node. Obtain that from the AWS EC2 console.
+- You can start adding content now, but, doing minor updates will make the site more secure and specific to your requirements:
+    - After logging in, click on the Settings menu item on the left-pane to get to the site configuration page.
+    - On the site configuration page,  update at least these items:
+        - Site Title
+        - Email Address
+
+- Under the user admin menu, on the top-right corner, select Edit My Profile option, and, there update at least these items:
+    - Password, using Reset Password button, if you like to change password from instance id.
+    - Email
+- If you have to point the new instance to an existing IP address such as EIP, update the database using the script available at https://github.com/kurianinc/ami-pub/blob/master/wordpress/scripts/update-site-url.sh. Take a backup of database _wordpress_ before running this script.
+- If there are multiple network sites created already, and, the IP has to be updated as above, run the script for each network by changing the database names. Take a backup of database _wordpress_ before running this script.
+- It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address in the database.
+
 
 # Hosting Website on WordPress
 
