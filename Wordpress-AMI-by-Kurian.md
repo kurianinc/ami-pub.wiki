@@ -16,7 +16,7 @@ WordPress is a PHP application that runs on Apache HTTP server and uses MySQL or
 
 # Version 5.6
 - Wordpress running on open-source MariaDB, fully compatible with MySQL.
-- Hardened database.
+- Hardened MariaDB 10.5 database.
 - PHP 7 and Apache 2.x
 
 ## Supported Platforms
