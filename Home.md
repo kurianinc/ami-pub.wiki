@@ -4,11 +4,11 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 
 ## Kurian AMIs in AWS Marketplace
 
-- [[Jenkins Automation Server|Jenkins-2.x-AMI-by-Kurian]]
-- [[Jenkins Build Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
-- [[Secured MariaDB|Secured-MariaDB-AMI]]
+- [[Jenkins Server|Jenkins-2.x-AMI-by-Kurian]]
+- [[Jenkins Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
+- [[Secured MariaDB Server|Secured-MariaDB-AMI]]
 - [[LAMP Stack|LAMP-Stack]]
-- [[Wordpress|Wordpress-AMI-by-Kurian]]
+- [[Wordpress on LAMP Stack|Wordpress-AMI-by-Kurian]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
