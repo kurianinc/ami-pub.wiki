@@ -6,7 +6,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 
 - [[Jenkins Automation Server|Jenkins-2.x-AMI-by-Kurian]]
 - [[Jenkins Build Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
-- [[Secured MariaDB|Secured-MariaDB]]
+- [[Secured MariaDB|Secured-MariaDB-AMI]]
 - [[LAMP Stack|LAMP-Stack]]
 - [[Wordpress|Wordpress-AMI-by-Kurian]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
