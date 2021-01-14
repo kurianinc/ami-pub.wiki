@@ -18,7 +18,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Secured MariaDB 10.5 AMI Red Hat Enterprise Linux 7.9](TBD)
 - [Secured MariaDB 10.5 AMI for Red Hat Enterprise Linux 8.3](TBD)
 - [Secured MariaDB 10.5 AMI for Debian 10](TBD)
-- [Secured MariaDB 10.5 AMI for Ubuntu 16.04](TBD)
+- [Secured MariaDB 10.5 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08T1J35R1)
 - [Secured MariaDB 10.5 AMI for Ubuntu 18.04](TBD)
 
 # Unsupported Configurations
