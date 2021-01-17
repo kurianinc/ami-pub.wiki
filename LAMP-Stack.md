@@ -9,10 +9,10 @@ The version of Kurian's LAMP Stack AMI tied to the main version of PHP.
 - Latest, stable release with OS patches.
 - Secured MariaDB installation.
 
-# How It Works
+# How it works
 The LAMP Stack is pre-configured with Apache, MariaDB and PHP. If the web application requires database support those objects need to be created and data be populated.
 
-# Supported Platforms
+# Supported platforms
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
@@ -25,12 +25,6 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [LAMP Stack 7 AMI for Ubuntu 16.04](TBD)
 - [LAMP Stack 7 AMI for Ubuntu 18.04](TBD)
 - [LAMP Stack 7 AMI for Ubuntu 20.04](TBD)
-
-# Unsupported Configurations
-Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
-- Name of Software to be on the AMI with version numbers.
-- Linux distribution and the version.
-- The EC2 instance type you plan to spin up from the AMI (optional).
 
 # Configuration
 -  mysql_secure_installation has been run on MariaDB and the root access is password authenticated, and it can be accessed only locally. For accessing database from remote hosts set up non-root users.
@@ -92,4 +86,10 @@ Use the following AWS defined user to SSH into a newly spun up EC2 node:
 - CentOS: centos
 - Debian Linux: admin
 - Ubuntu: ubuntu
+
+# Unsupported configurations
+Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
+- Name of Software to be on the AMI with version numbers.
+- Linux distribution and the version.
+- The EC2 instance type you plan to spin up from the AMI (optional).
 
