@@ -36,6 +36,8 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 The html or PHP applications can be deployed by copying that to the document root and setting the correct permissions. Those settings are operating system dependent as documented below:
 
 ## Document Root
+
+### Default document root
 - Amazon Linux: /var/www
 - Debian: /var/www
 - Ubuntu: /var/www
@@ -43,6 +45,17 @@ The html or PHP applications can be deployed by copying that to the document roo
 - Fedora: /var/www
 - Red Hat Enterprise Linux: /var/www
 - SUSE distributions: /srv/www
+
+If you like to use a different location for document root, that must be updated in the Apache configuration file and its location depends on the Linux distribution as follows.
+
+### Apache config file
+- Amazon Linux: /etc/httpd/conf/httpd.conf
+- Debian: /etc/apache2/sites-enabled/000-default.conf
+- Ubuntu: /etc/apache2/sites-enabled/000-default.conf
+- CentOS: /etc/httpd/conf/httpd.conf
+- Fedora: /etc/httpd/conf/httpd.conf
+- Red Hat Enterprise Linux: /etc/httpd/conf/httpd.conf
+- SUSE distributions: /etc/apache2/default-server.conf
 
 ## OS owner
 - Amazon Linux: apache
