@@ -2,7 +2,7 @@
 
 Kurian's LAMP stack has the latest version of Apache, MariaDB and PHP pre-installed on the target Linux platform that is updated with OS and security patches. The MariaDB is secured and a PHP application can readily be deployed on a node that's spun up from this AMI. 
 
-The version of Kurian's LAMP Stack AMI tied to the main version of PHP.
+The version of Kurian's LAMP Stack AMI is tied to the major version of PHP used in the stack.
 
 # Features
 - Latest versions of Apache, MariaDB and PHP.
