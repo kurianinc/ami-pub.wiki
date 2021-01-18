@@ -16,14 +16,14 @@ The LAMP Stack is pre-configured with Apache, MariaDB and PHP. If the web applic
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [LAMP Stack 7 AMI for Amazon Linux 2](TBD)
-- [LAMP Stack 7 AMI for CentOS 7.9](TBD)
+- [LAMP Stack 7 AMI for Amazon Linux 2](http://aws.amazon.com/marketplace/pp/B08T9ZF963)
+- [LAMP Stack 7 AMI for CentOS 7.9](http://aws.amazon.com/marketplace/pp/B08TB1YY1Y)
 - [LAMP Stack 7 AMI CentOS 8.3](TBD) 
-- [LAMP Stack 7 AMI Red Hat Enterprise Linux 7.9](TBD)
-- [LAMP Stack 7 AMI for Red Hat Enterprise Linux 8.3](TBD)
-- [LAMP Stack 7 AMI for Debian 10](TBD)
-- [LAMP Stack 7 AMI for Ubuntu 16.04](TBD)
-- [LAMP Stack 7 AMI for Ubuntu 18.04](TBD)
+- [LAMP Stack 7 AMI Red Hat Enterprise Linux 7.9](http://aws.amazon.com/marketplace/pp/B08TB1YY1Y)
+- [LAMP Stack 7 AMI for Red Hat Enterprise Linux 8.3](http://aws.amazon.com/marketplace/pp/B08T9WQ22H)
+- [LAMP Stack 7 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08TB4S74K)
+- [LAMP Stack 7 AMI for Ubuntu 16.04](http://aws.amazon.com/marketplace/pp/B08TB512DL)
+- [LAMP Stack 7 AMI for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08TB1NGL7)
 - [LAMP Stack 7 AMI for Ubuntu 20.04](TBD)
 
 # Configuration
