@@ -12,14 +12,16 @@ The MariaDB database server is ready for use when an EC2 instance is spun from t
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Secured MariaDB 10.5 AMI for Amazon Linux 2](TBD)
-- [Secured MariaDB 10.5 AMI for CentOS 7.9](TBD)
+- [Secured MariaDB 10.5 AMI for Amazon Linux 2](http://aws.amazon.com/marketplace/pp/B08T9X8CD6)
+- [Secured MariaDB 10.5 AMI for CentOS 7.9](http://aws.amazon.com/marketplace/pp/B08T9W487L)
 - [Secured MariaDB 10.5 AMI CentOS 8.3](TBD) 
-- [Secured MariaDB 10.5 AMI Red Hat Enterprise Linux 7.9](TBD)
-- [Secured MariaDB 10.5 AMI for Red Hat Enterprise Linux 8.3](TBD)
-- [Secured MariaDB 10.5 AMI for Debian 10](TBD)
+- [Secured MariaDB 10.5 AMI Red Hat Enterprise Linux 7.9](http://aws.amazon.com/marketplace/pp/B08T9X3YSW)
+- [Secured MariaDB 10.5 AMI for Red Hat Enterprise Linux 8.3](https://aws.amazon.com/marketplace/pp/B08T9W7C1Q)
+- [Secured MariaDB 10.5 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08T9VNBT1)
 - [Secured MariaDB 10.5 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08T1J35R1)
-- [Secured MariaDB 10.5 AMI for Ubuntu 18.04](TBD)
+- [Secured MariaDB 10.5 AMI for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08T9XXXPY)
+- [Secured MariaDB 10.5 AMI for Ubuntu 20.04](http://aws.amazon.com/marketplace/pp/B08T9VWKGW)
+
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
