@@ -24,7 +24,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [LAMP Stack 7 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08TB4S74K)
 - [LAMP Stack 7 AMI for Ubuntu 16.04](http://aws.amazon.com/marketplace/pp/B08TB512DL)
 - [LAMP Stack 7 AMI for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08TB1NGL7)
-- [LAMP Stack 7 AMI for Ubuntu 20.04](TBD)
+- [LAMP Stack 7 AMI for Ubuntu 20.04](http://aws.amazon.com/marketplace/pp/B08TBQ9DM6)
 
 # Configuration
 -  mysql_secure_installation has been run on MariaDB and the root access is password authenticated, and it can be accessed only locally. For accessing database from remote hosts set up non-root users.
