@@ -24,13 +24,13 @@ WordPress is a PHP application that runs on Apache HTTP server and uses MySQL or
 Pick any one of the below Linux platforms to run your Wordpress instance. The links will take you to AWS Marketplace where you can subscribe the related AMI to spin up the EC2 instance.
 
 - [Wordpress 5.6 for RedHat Enterprise Linux 7.9]()
-- [Wordpress 5.6 for RedHat Enterprise Linux 8.3]()
+- [Wordpress 5.6 for RedHat Enterprise Linux 8.3](http://aws.amazon.com/marketplace/pp/B08TBR4G5V)
 - [Wordpress 5.6 for Ubuntu 16.04]()
-- [Wordpress 5.6 for Ubuntu 18.04]()
-- [Wordpress 5.6 for Ubuntu 20.04]()
+- [Wordpress 5.6 for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08TBSGY7B)
+- [Wordpress 5.6 for Ubuntu 20.04](http://aws.amazon.com/marketplace/pp/B08TBW6PGQ)
 - [Wordpress 5.6 for CentOS 7.9]()
 - [Wordpress 5.6 for Debian 10]()
-- [Wordpress 5.6 for Amazon Linux 2]()
+- [Wordpress 5.6 for Amazon Linux 2](http://aws.amazon.com/marketplace/pp/B08TBS9Y5T)
 
 If Wordpress AMI for your favorite platform is not listed here, Kurian might be able to create that for you on demand. Contact us!
 
