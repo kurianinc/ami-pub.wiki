@@ -31,7 +31,7 @@ Following distributions and versions are supported:
 
 ## Ubuntu
 - 16.04
-- 18.04
+- [18.04](http://aws.amazon.com/marketplace/pp/B08TJ4GXXS) ​​​​​
 - 20.04
 
 
