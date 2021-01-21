@@ -23,14 +23,14 @@ Following distributions and versions of AMIs are available on AWS Marketplace:
 - [8.3](https://aws.amazon.com/marketplace/pp/B08THYZYXB)
 
 ## SUSE Enterprise Server Linux
-- 12
-- 15
+- [12 SP 5](https://aws.amazon.com/marketplace/pp/B08TM5GXBF)
+- 15 SP 2
 
 ## openSUSE Linux
-- 15
+- Leap 15.2
 
 ## Ubuntu
-- 16.04
+- [16.04](https://aws.amazon.com/marketplace/pp/B08TJ3M6FZ)
 - [18.04](http://aws.amazon.com/marketplace/pp/B08TJ4GXXS) ​​​​​
 - [20.04](https://aws.amazon.com/marketplace/pp/B08TMK79Q4)
 
