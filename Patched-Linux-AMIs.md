@@ -5,22 +5,22 @@ Kurian's Linux operating systems AMIs are patched and up-to-date on the day of t
 Following distributions and versions are supported:
 
 ## Amazon Linux
-- 2018
-- 2
+- [2018](https://aws.amazon.com/marketplace/pp/B08THXKRNC)
+- [2](https://aws.amazon.com/marketplace/pp/B08TJ2TYZW)
 
 ## CentOS
-- 7
-- 8
+- [7.9](https://aws.amazon.com/marketplace/pp/B08THSZJCZ)
+- [8.3](https://aws.amazon.com/marketplace/pp/B08THTF4RK)
 
 ## Debian Linux
-- 10
+- [10](https://aws.amazon.com/marketplace/pp/B08THSSJDS)
 
 ## Fedora Linux
 - 33
 
 ## Red Hat Enterprise Linux
 - 7
-- 8
+- [8](https://aws.amazon.com/marketplace/pp/B08THYZYXB)
 
 ## SUSE Enterprise Server Linux
 - 12
