@@ -16,7 +16,7 @@ Following distributions and versions of AMIs are available on AWS Marketplace:
 - [10](https://aws.amazon.com/marketplace/pp/B08THSSJDS)
 
 ## Fedora Linux
-- 33
+- [31](https://aws.amazon.com/marketplace/pp/B08TMGG5QS)
 
 ## Red Hat Enterprise Linux
 - 7.9
@@ -32,7 +32,7 @@ Following distributions and versions of AMIs are available on AWS Marketplace:
 ## Ubuntu
 - 16.04
 - [18.04](http://aws.amazon.com/marketplace/pp/B08TJ4GXXS) ​​​​​
-- 20.04
+- [20.04](https://aws.amazon.com/marketplace/pp/B08TMK79Q4)
 
 
 
