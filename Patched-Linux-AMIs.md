@@ -2,7 +2,7 @@
 
 Kurian's Linux operating systems AMIs are patched and up-to-date on the day of the release, and the updates are published every quarter. These AMIs are ideal to be used in automated provisioning processes such as that in an auto-scale group without having to worry about the availability of latest patches and the delay of applying those before adding the machines to a cluster.
 
-Following distributions and versions are supported:
+Following distributions and versions of AMIs are available on AWS Marketplace:
 
 ## Amazon Linux
 - [2018](https://aws.amazon.com/marketplace/pp/B08THXKRNC)
@@ -19,8 +19,8 @@ Following distributions and versions are supported:
 - 33
 
 ## Red Hat Enterprise Linux
-- 7
-- [8](https://aws.amazon.com/marketplace/pp/B08THYZYXB)
+- 7.9
+- [8.3](https://aws.amazon.com/marketplace/pp/B08THYZYXB)
 
 ## SUSE Enterprise Server Linux
 - 12
