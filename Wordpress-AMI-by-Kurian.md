@@ -50,6 +50,7 @@ If Wordpress AMI for your favorite platform is not listed here, Kurian might be 
 - If you have to point the new instance to an existing IP address such as EIP, update the database using the script available at https://github.com/kurianinc/ami-pub/blob/master/wordpress/scripts/update-site-url.sh. Take a backup of database _wordpress_ before running this script.
 - If there are multiple network sites created already, and, the IP has to be updated as above, run the script for each network by changing the database names. Take a backup of database _wordpress_ before running this script.
 - It is recommended to use a domain name for site url, instead of IP address, in production, as migration to new EC2 instances will be hard with IP address hardcoded in the database.
+- To administer MariaDB database login to database as `root` locally with EC2 node instance id as the password. If that password doesn't work use `dummypass`.
 
 # Versions 5.2 and lower
 These legacy versions are marked for EOL. You are recommended to upgrade to the latest AMI.
