@@ -42,11 +42,8 @@ Using the related MariaDB documentation migrate old databases to the newly creat
 Kurian can help with configuring Jenkins for your specific needs. Contact us with details to contact@kurianinc.us
 
 # Remote Access to EC2 Node
-The communication between Jenkins master and slave host is over ssl and port 22 must be opened on the slave host for the Jenkins master. 
 
-The headless user is needed on the slave host for the communication between Jenkins master and slave. On the AMI `jenkins` has been setup for that purpose.
-
-In addition, following are the standard AWS defined users available when a node is provisioned:
+Following are the standard AWS defined users available when a node is provisioned:
 - Amazon Linux: ec2-user
 - Red Hat Linux: ec2-user
 - SuSE Linux: ec2-user
