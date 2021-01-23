@@ -32,7 +32,7 @@ Kurian releases latest, stable versions of open source software on popular Linux
 # Configuration
 - Besides running mysql_secure_installation for securing the database, no configuration is done.
 - SSH into the EC2 instance running the database as user specific to the operating system. See `Remote Access to EC2 Node` below to see the users listed.
-- Connect to the database as `root` using instance id as the password. Change password if needed.
+- Connect to the database as `root` using instance id as the password. If that doesn't work try the password `dummypass`. Change password if needed.
 
 # Upgrade
 Using the related MariaDB documentation migrate old databases to the newly created instance.
