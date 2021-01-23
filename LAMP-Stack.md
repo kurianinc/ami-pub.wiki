@@ -29,7 +29,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 # Configuration
 -  mysql_secure_installation has been run on MariaDB and the root access is password authenticated, and it can be accessed only locally. For accessing database from remote hosts set up non-root users.
 - SSH into the EC2 instance running the database as user specific to the operating system. See `Remote Access to EC2 Node` below to see the users listed.
-- Connect to the database as `root` using instance id as the password. Change password if needed.
+- Connect to the database as `root` using instance id as the password. If that password doesn't work use `dummypass`. Change password if needed.
 
 # Application installation
 
