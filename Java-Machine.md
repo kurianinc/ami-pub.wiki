@@ -23,7 +23,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Java Machine AMI for Red Hat Enterprise Linux 8](TBD)
 - [Java Machine AMI for Fedora 31](TBD)
 - [Java Machine AMI for Debian 10](TBD)
-- [Java Machine for Ubuntu 16.04](TBD)
+- [Java Machine AMI for Ubuntu 16.04](TBD)
 - [Java Machine AMI for Ubuntu 18.04](TBD)
 - [Java Machine AMI for Ubuntu 20.04](TBD)
 - [Java Machine AMI for openSUSE 15](TBD)
