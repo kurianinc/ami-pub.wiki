@@ -10,10 +10,10 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[LAMP Stack|LAMP-Stack]]
 - [OpenJDK Java Machine](https://github.com/kurianinc/ami-pub/wiki/Java-Machine)
 - [[Wordpress on LAMP Stack|Wordpress-AMI-by-Kurian]]
+- [Patched Linux Distributions](https://github.com/kurianinc/ami-pub/wiki/Patched-Linux-AMIs)
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
-- [[CentOS 8|CentOS-8-by-Kurian]]
 
 
 ## Support
