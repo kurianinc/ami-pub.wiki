@@ -8,12 +8,13 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[Jenkins Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
 - [[Secured MariaDB Server|Secured-MariaDB-AMI]]
 - [[LAMP Stack|LAMP-Stack]]
+- [OpenJDK Java Machine](https://github.com/kurianinc/ami-pub/wiki/Java-Machine)
 - [[Wordpress on LAMP Stack|Wordpress-AMI-by-Kurian]]
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
 - [[CentOS 8|CentOS-8-by-Kurian]]
-- [[Asgard|Asgard-1.5.1-AMI-by-Kurian]] -- EOL
+
 
 ## Support
 
