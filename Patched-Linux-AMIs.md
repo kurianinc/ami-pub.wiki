@@ -19,7 +19,7 @@ Following distributions and versions of AMIs are available on AWS Marketplace:
 - [31](https://aws.amazon.com/marketplace/pp/B08TMGG5QS)
 
 ## Red Hat Enterprise Linux
-- 7.9
+- [7.9](https://aws.amazon.com/marketplace/pp/B08THW1QVR)
 - [8.3](https://aws.amazon.com/marketplace/pp/B08THYZYXB)
 
 ## SUSE Enterprise Server Linux
