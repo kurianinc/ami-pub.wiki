@@ -14,7 +14,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 
 - [Secured MariaDB 10.5 AMI for Amazon Linux 2](http://aws.amazon.com/marketplace/pp/B08T9X8CD6)
 - [Secured MariaDB 10.5 AMI for CentOS 7.9](http://aws.amazon.com/marketplace/pp/B08T9W487L)
-- [Secured MariaDB 10.5 AMI CentOS 8.3](TBD) 
+- [Secured MariaDB 10.5 AMI CentOS 8.3](https://aws.amazon.com/marketplace/pp/B08V1BDL9Z) 
 - [Secured MariaDB 10.5 AMI Red Hat Enterprise Linux 7.9](http://aws.amazon.com/marketplace/pp/B08T9X3YSW)
 - [Secured MariaDB 10.5 AMI for Red Hat Enterprise Linux 8.3](https://aws.amazon.com/marketplace/pp/B08T9W7C1Q)
 - [Secured MariaDB 10.5 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08T9VNBT1)
