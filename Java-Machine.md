@@ -15,20 +15,20 @@ Point JAVA_HOME to the appropriate location if the JDK version needed is not the
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Java Machine for Amazon Linux 2018](TBD)
-- [Java Machine AMI for Amazon Linux 2](TBD)
-- [Java Machine AMI for CentOS 7](TBD)
+- [Java Machine AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08V583DB1)
+- [Java Machine AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08V5GJK43)
+- [Java Machine AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08V51VFCN)
 - [Java Machine AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08V5PM5JC) 
-- [Java Machine AMI for Red Hat Enterprise Linux 7](TBD)
-- [Java Machine AMI for Red Hat Enterprise Linux 8](TBD)
-- [Java Machine AMI for Fedora 31](TBD)
-- [Java Machine AMI for Debian 10](TBD)
-- [Java Machine AMI for Ubuntu 16.04](TBD)
-- [Java Machine AMI for Ubuntu 18.04](TBD)
-- [Java Machine AMI for Ubuntu 20.04](TBD)
+- [Java Machine AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08V4RWHM5)
+- [Java Machine AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08V5RNT55)
+- [Java Machine AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08V5MJT7S)
+- [Java Machine AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08V4ZZ94D)
+- [Java Machine AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08V5D8BFH)
+- [Java Machine AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08V5BPWNV)
+- [Java Machine AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08V5K4Z1V)
 - [Java Machine AMI for openSUSE 15](TBD)
-- [Java Machine AMI for SUSE Linux Enterprise Server 12](TBD)
-- [Java Machine AMI for SUSE Linux Enterprise Server 15](TBD)
+- [Java Machine AMI for SUSE Linux Enterprise Server SP12](https://aws.amazon.com/marketplace/pp/B08V5F7D9M)
+- [Java Machine AMI for SUSE Linux Enterprise Server SP15](TBD)
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
