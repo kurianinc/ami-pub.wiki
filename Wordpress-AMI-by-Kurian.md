@@ -28,7 +28,8 @@ Pick any one of the below Linux platforms to run your Wordpress instance. The li
 - [Wordpress 5.6 for Ubuntu 16.04]()
 - [Wordpress 5.6 for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08TBSGY7B)
 - [Wordpress 5.6 for Ubuntu 20.04](http://aws.amazon.com/marketplace/pp/B08TBW6PGQ)
-- [Wordpress 5.6 for CentOS 7.9]()
+- [Wordpress 5.6 for CentOS 7.9](https://aws.amazon.com/marketplace/pp/B08V1HB5Y2)
+- [Wordpress 5.6 for CentOS 8.3](https://aws.amazon.com/marketplace/pp/B08V1HB5Y2)
 - [Wordpress 5.6 for Debian 10]()
 - [Wordpress 5.6 for Amazon Linux 2](http://aws.amazon.com/marketplace/pp/B08TBS9Y5T)
 
