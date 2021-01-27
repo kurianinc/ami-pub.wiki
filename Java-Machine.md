@@ -18,7 +18,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Java Machine for Amazon Linux 2018](TBD)
 - [Java Machine AMI for Amazon Linux 2](TBD)
 - [Java Machine AMI for CentOS 7](TBD)
-- [Java Machine AMI for CentOS 8](TBD) 
+- [Java Machine AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08V5PM5JC) 
 - [Java Machine AMI for Red Hat Enterprise Linux 7](TBD)
 - [Java Machine AMI for Red Hat Enterprise Linux 8](TBD)
 - [Java Machine AMI for Fedora 31](TBD)
