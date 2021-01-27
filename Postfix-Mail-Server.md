@@ -7,7 +7,7 @@ Postfix can be used as a full-featured SMTP server or as a Mail Transfer Agent (
 Following distributions and versions of AMIs are available on AWS Marketplace:
 
 ## Ubuntu
-- [18.04](TBD)
+- [18.04](https://aws.amazon.com/marketplace/pp/B08V5MVTHY)
 
 # Unsupported Configurations
 
