@@ -15,7 +15,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
-- [Postfix Mail Server](https://github.com/kurianinc/ami-pub/wiki/Apache-Web-Server)
+- [Postfix Mail Server](https://github.com/kurianinc/ami-pub/wiki/Postfix-Mail-Server)
 
 ## Support
 
