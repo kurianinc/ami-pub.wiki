@@ -4,6 +4,7 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 
 ## Kurian AMIs in AWS Marketplace
 
+- [Apache Web Server](https://github.com/kurianinc/ami-pub/wiki/Apache-Web-Server)
 - [[Jenkins Server|Jenkins-2.x-AMI-by-Kurian]]
 - [[Jenkins Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
 - [[Secured MariaDB Server|Secured-MariaDB-AMI]]
@@ -14,7 +15,6 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
-
 
 ## Support
 
