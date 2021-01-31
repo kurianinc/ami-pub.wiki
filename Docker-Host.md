@@ -1,5 +1,5 @@
 # Docker Host
-The latest, stable version of Docker is installed and configured on this AMI that is built on the OS updated with latest patches. When the EC2 node spun up from this AMI is ready the Docker service is available for use, for building images or running microservices.    
+The latest, stable version of Docker is installed and configured on this AMI that is built on the OS updated with the latest patches. When the EC2 node is spun up from this AMI it is ready with the Docker service running and available for use, for building images and running microservices.    
 
 # Features
 - Latest, stable version of Docker.
