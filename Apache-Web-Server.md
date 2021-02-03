@@ -21,11 +21,11 @@ The AMI is preinstalled with Apache and PHP with supporting modules especially f
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
 - [Apache Web Server AMI for Amazon Linux 2018]()
-- [Apache Web Server AMI for Amazon Linux 2]()
+- [Apache Web Server AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08VRGXBG7)
 - [Apache Web Server AMI for CentOS 7]()
 - [Apache Web Server AMI for CentOS 8]() 
-- [Apache Web Server AMI for Red Hat Enterprise Linux 7]()
-- [Apache Web Server AMI for Red Hat Enterprise Linux 8]()
+- [Apache Web Server AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08VRF3B2M)
+- [Apache Web Server AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08VS542X8)
 - [Apache Web Server AMI for Fedora 31]()
 - [Apache Web Server AMI for Debian 10]()
 - [Apache Web Server AMI for Ubuntu 16.04]()
