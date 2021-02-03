@@ -27,7 +27,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Web Server AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08VRF3B2M)
 - [Apache Web Server AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08VS542X8)
 - [Apache Web Server AMI for Fedora 31]()
-- [Apache Web Server AMI for Debian 10]()
+- [Apache Web Server AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08VS4YSN6)
 - [Apache Web Server AMI for Ubuntu 16.04]()
 - [Apache Web Server AMI for Ubuntu 18.04]()
 - [Apache Web Server AMI for Ubuntu 20.04]()
