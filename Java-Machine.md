@@ -26,9 +26,9 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Java Machine AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08V5D8BFH)
 - [Java Machine AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08V5BPWNV)
 - [Java Machine AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08V5K4Z1V)
-- [Java Machine AMI for openSUSE 15](TBD)
-- [Java Machine AMI for SUSE Linux Enterprise Server SP12](https://aws.amazon.com/marketplace/pp/B08V5F7D9M)
-- [Java Machine AMI for SUSE Linux Enterprise Server SP15](TBD)
+- [Java Machine AMI for openSUSE Leap 15.2](https://aws.amazon.com/marketplace/pp/B08VRN833V)
+- [Java Machine AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08V5F7D9M)
+- [Java Machine AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08VS6DVFK)
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
