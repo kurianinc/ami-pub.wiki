@@ -20,20 +20,20 @@ The AMI is preinstalled with Apache and PHP with supporting modules especially f
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Apache Web Server AMI for Amazon Linux 2018]()
+- [Apache Web Server AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08VS9PQP6)
 - [Apache Web Server AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08VRGXBG7)
-- [Apache Web Server AMI for CentOS 7]()
-- [Apache Web Server AMI for CentOS 8]() 
+- [Apache Web Server AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08VVX6CV9)
+- [Apache Web Server AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08VVYJ6Q5) 
 - [Apache Web Server AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08VRF3B2M)
 - [Apache Web Server AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08VS542X8)
-- [Apache Web Server AMI for Fedora 31]()
+- [Apache Web Server AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08VWJ3P5G)
 - [Apache Web Server AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08VS4YSN6)
-- [Apache Web Server AMI for Ubuntu 16.04]()
-- [Apache Web Server AMI for Ubuntu 18.04]()
-- [Apache Web Server AMI for Ubuntu 20.04]()
+- [Apache Web Server AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08VSCKY1C)
+- [Apache Web Server AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08VS9QH4Z)
+- [Apache Web Server AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08VWGQJ5W)
 - [Apache Web Server AMI for openSUSE 15](TBD)
-- [Apache Web Server AMI for SUSE Linux Enterprise Server SP12]()
-- [Apache Web Server AMI for SUSE Linux Enterprise Server SP15](TBD)
+- [Apache Web Server AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08VW8NGGJ)
+- [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2](TBD)
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
