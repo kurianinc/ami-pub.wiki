@@ -1,0 +1,1 @@
+Checkout this page https://github.com/kurianinc/ami-pub/wiki/Jenkins-2.x-AMI-by-Kurian
