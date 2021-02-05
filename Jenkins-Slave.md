@@ -1,0 +1,1 @@
+Checkout this page https://github.com/kurianinc/ami-pub/wiki/Jenkins-Build-Slave-AMI-by-Kurian
