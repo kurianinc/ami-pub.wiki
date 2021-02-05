@@ -5,8 +5,9 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 ## Kurian AMIs in AWS Marketplace
 
 - [Apache Web Server](https://github.com/kurianinc/ami-pub/wiki/Apache-Web-Server)
-- [[Jenkins Server|Jenkins-2.x-AMI-by-Kurian]]
-- [[Jenkins Slave|Jenkins-Build-Slave-AMI-by-Kurian]]
+- [[Jenkins Server|Jenkins-Server]]
+- [[Jenkins Slave|Jenkins-Slave]]
+- [[Kurian Build Server|Kurian-Build-Server]]
 - [[Secured MariaDB Server|Secured-MariaDB-AMI]]
 - [[LAMP Stack|LAMP-Stack]]
 - [OpenJDK Java Machine](https://github.com/kurianinc/ami-pub/wiki/Java-Machine)
