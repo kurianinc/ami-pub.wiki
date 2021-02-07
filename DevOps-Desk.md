@@ -20,3 +20,40 @@ These are the main tools available:
   * `netstat` is used to report network connections, routing tables, and interface statistics.
   * `route` is used to manipulate the IP routing table.
 
+# Supported Platforms
+
+Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
+
+- [DevOps Desk 1.0 with Ansible for CentOS 7](https://aws.amazon.com/marketplace/pp/B08735ZCS9)
+- [DevOps Desk 1.0 with Ansible for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B087369QWQ)
+- [DevOps Desk 1.0 with Ansible for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B0873556RS)
+
+# Unsupported Configurations
+Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
+- Name of Software to be on the AMI with version numbers.
+- Linux distribution and the version.
+- The EC2 instance type you plan to spin up from the AMI (optional).
+
+# Configuration
+
+# Upgrade
+- Spin up new EC2 node with the latest DevOps Desk AMI.
+- From the old host move configuration files and data to the new node. 
+- Check versions of the tools on the new host and perform tools related upgrades of the related configuration files as needed.
+
+# Maintenance and Troubleshooting
+
+Kurian can help with configuring the application for your specific needs. Contact us with details to contact@kurianinc.us
+
+# Remote Access to EC2 Node
+
+Following are the standard AWS defined users available for SSH when a node is provisioned:
+- Amazon Linux: ec2-user
+- Red Hat Linux: ec2-user
+- SuSE Linux: ec2-user
+- Fedora: fedora
+- CentOS: centos
+- Debian Linux: admin
+- Ubuntu: ubuntu
+
+
