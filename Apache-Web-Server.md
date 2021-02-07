@@ -47,7 +47,7 @@ Kurian releases latest, stable versions of open source software on popular Linux
 
 # Maintenance and Troubleshooting
 
-Kurian can help with configuring Jenkins for your specific needs. Contact us with details to contact@kurianinc.us
+Kurian can help with configuring the application for your specific needs. Contact us with details to contact@kurianinc.us
 
 # Remote Access to EC2 Node
 
