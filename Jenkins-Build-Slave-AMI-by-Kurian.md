@@ -78,19 +78,19 @@ In a Jenkins based CI/CD pipeline, the Jenkins jobs can be configured to run on 
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Jenkins Build Slave AMI for Amazon Linux 2018](TBD)
-- [Jenkins Build Slave AMI for Amazon Linux 2](TBD)
-- [Jenkins Build Slave AMI for CentOS 7](TBD)
-- [Jenkins Build Slave AMI for CentOS 8](TBD) 
-- [Jenkins Build Slave AMI for Red Hat Enterprise Linux 7](TBD)
-- [Jenkins Build Slave AMI for Red Hat Enterprise Linux 8](TBD)
-- [Jenkins Build Slave AMI for Fedora 31](TBD)
-- [Jenkins Build Slave AMI for Debian 10](TBD)
-- [Jenkins Build Slave AMI for Ubuntu 16.04](TBD)
-- [Jenkins Build Slave AMI for Ubuntu 18.04](TBD)
-- [Jenkins Build Slave AMI for openSUSE 15](TBD)
-- [Jenkins Build Slave AMI for SUSE Linux Enterprise Server 12](TBD)
-- [Jenkins Build Slave AMI for SUSE Linux Enterprise Server 15](TBD)
+- [Jenkins Build Slave AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B088KRMB24)
+- [Jenkins Build Slave AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B088KRK7P7)
+- [Jenkins Build Slave AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B088KS5D57)
+- [Jenkins Build Slave AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B088KRG633) 
+- [Jenkins Build Slave AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B088KQQXMF)
+- [Jenkins Build Slave AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B088KQF8YZ)
+- [Jenkins Build Slave AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B088KTFRVW)
+- [Jenkins Build Slave AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B088KS25WR)
+- [Jenkins Build Slave AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B088KR1CT2)
+- [Jenkins Build Slave AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B088KR8MHC)
+- [Jenkins Build Slave AMI for openSUSE 15](https://aws.amazon.com/marketplace/pp/B088KRDZL6)
+- [Jenkins Build Slave AMI for SUSE Linux Enterprise Server 12](https://aws.amazon.com/marketplace/pp/B088KR5HD9)
+- [Jenkins Build Slave AMI for SUSE Linux Enterprise Server 15](https://aws.amazon.com/marketplace/pp/B088KR6FDX)
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
