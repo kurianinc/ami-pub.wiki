@@ -31,9 +31,9 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Web Server AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08VSCKY1C)
 - [Apache Web Server AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08VS9QH4Z)
 - [Apache Web Server AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08VWGQJ5W)
-- [Apache Web Server AMI for openSUSE 15](TBD)
+- [Apache Web Server AMI for openSUSE Leap 15.2](https://aws.amazon.com/marketplace/pp/B08W4F5KSD)
 - [Apache Web Server AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08VW8NGGJ)
-- [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2](TBD)
+- [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08W4F2XSL)
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
