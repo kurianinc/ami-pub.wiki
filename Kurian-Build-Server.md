@@ -81,7 +81,7 @@ A node spun up from this AMI could be used immediately for compiling software an
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Build Server for Amazon Linux 2018](TBD)
+- [Build Server for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08W8R8SRV)
 - [Build Server for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08W59H13Z)
 - [Build Server for CentOS 7](https://aws.amazon.com/marketplace/pp/B08W5912LQ)
 - [Build Server for CentOS 8](https://aws.amazon.com/marketplace/pp/B08W5B7DK6) 
@@ -93,7 +93,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Build Server for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08W58XHT4)
 - [Build Server for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08W5BNVZM)
 - [Build Server for openSUSE Leap 15.2](TBD)
-- [Build Server for SUSE Linux Enterprise Server 12](TBD)
+- [Build Server for SUSE Linux Enterprise Server 12](https://aws.amazon.com/marketplace/pp/B08W9JSC2D)
 - [Build Server for SUSE Linux Enterprise Server 15](TBD)
 
 # Unsupported Configurations
