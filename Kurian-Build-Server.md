@@ -92,9 +92,9 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Build Server for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08W59SL1B)
 - [Build Server for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08W58XHT4)
 - [Build Server for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08W5BNVZM)
-- [Build Server for openSUSE Leap 15.2](TBD)
+- [Build Server for openSUSE Leap 15.2](http://aws.amazon.com/marketplace/pp/B08W9Q5XV1)
 - [Build Server for SUSE Linux Enterprise Server 12](https://aws.amazon.com/marketplace/pp/B08W9JSC2D)
-- [Build Server for SUSE Linux Enterprise Server 15](TBD)
+- [Build Server for SUSE Linux Enterprise Server 15](http://aws.amazon.com/marketplace/pp/B08W9LJXH3)
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
