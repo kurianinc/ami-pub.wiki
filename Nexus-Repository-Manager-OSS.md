@@ -27,12 +27,6 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Web Server AMI for SUSE Linux Enterprise Server 12 SP5]()
 - [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2]()
 
-# Unsupported Configurations
-Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
-- Name of Software to be on the AMI with version numbers.
-- Linux distribution and the version.
-- The EC2 instance type you plan to spin up from the AMI (optional).
-
 # Configuration
 - When an EC2 node spun up from this AMI, Nexus Repository Manager would be up and running on port 8081 over HTTP.
 - The admin password is stored in `/opt/nexus/sonatype-work/nexus3/admin.password`. SSH into the node and get that password.
@@ -41,6 +35,12 @@ Kurian releases latest, stable versions of open source software on popular Linux
 - If the access on port 8081 is not feasible for some reason or if you like to HTTPS support plan to set up a reverse proxy following directions here https://help.sonatype.com/repomanager3/installation/run-behind-a-reverse-proxy. For this you also need point a CNAME, such as repository.mycompany.com, to the instance.
 - To configure a private Docker registry follow directions here https://help.sonatype.com/repomanager3/formats/docker-registry.
 - To add this instance as the repository server to a CI/CD pipeline you also need to implement a plugin on the build platform, such as `Nexus Platform Plugin` to Jenkins. Details can be found here https://help.sonatype.com/integrations/nexus-and-continuous-integration/nexus-platform-plugin-for-jenkins.  
+
+# Unsupported Configurations
+Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
+- Name of Software to be on the AMI with version numbers.
+- Linux distribution and the version.
+- The EC2 instance type you plan to spin up from the AMI (optional).
 
 # Upgrade
 Follow Sonatype documentation if you are using this EC2 instance for migrating an old instance of Nexus Repository to it.
