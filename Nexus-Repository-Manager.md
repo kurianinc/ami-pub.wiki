@@ -1,4 +1,4 @@
-# Nexus Repository Manager OSS
+# Nexus Repository Manager
 A repository manager is a key component in a CI/CD pipeline. It has to store a wide variety of artifacts that are needed for both build and deployment. It serves as a hub for storing and sharing both third-party libraries and internally built libraries and applications, that are used for build and deployment.  Nexus Repository Manager is one of the most popular applications that addresses this requirement 100% and more. It supports all types of artifacts from raw files through Linux repository specific artifacts like rpm and also Docker images. The Nexus Repository Manager can be configured as a private Docker registry also.      
 
 # Features
