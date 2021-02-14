@@ -30,7 +30,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 # Configuration
 - When an EC2 node spun up from this AMI, Nexus Repository Manager would be up and running on port 8081 over HTTP.
 - The admin password is stored in `/opt/nexus/sonatype-work/nexus3/admin.password`. SSH into the node and get that password.
-- Access the user interface using the URL http://EC2-NODE-IP:8081. Login as `admin` using the password obtained in the last step. An overview of the interface is available here https://help.sonatype.com/repomanager3/user-interface/user-interface-overview.
+- Access the user interface using the URL `http://EC2-NODE-IP:8081`. Login as `admin` using the password obtained in the last step. An overview of the interface is available here https://help.sonatype.com/repomanager3/user-interface/user-interface-overview.
 - Create the needed repositories. Guidelines are available at https://help.sonatype.com/repomanager3/repository-management.
 - If the access on port 8081 is not feasible for some reason or if you like to HTTPS support plan to set up a reverse proxy following directions here https://help.sonatype.com/repomanager3/installation/run-behind-a-reverse-proxy. For this you also need point a CNAME, such as repository.mycompany.com, to the instance.
 - To configure a private Docker registry follow directions here https://help.sonatype.com/repomanager3/formats/docker-registry.
