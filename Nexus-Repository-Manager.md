@@ -60,3 +60,5 @@ Following are the standard AWS defined users available for SSH when a node is pr
 - Debian Linux: admin
 - Ubuntu: ubuntu
 
+# Release history
+- 02/13/2021 - Initial release of version 3.29.2 on Debian 10, Ubuntu 16.04/18.04/20.04, Amazon Linux 2018/2, Fedora 31, CentOS 7.9/8.3, RHEL 7.9/8.3, SUSE 12.5/15.2, openSUSE Leap 15.2
