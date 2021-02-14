@@ -46,8 +46,9 @@ Kurian releases latest, stable versions of open source software on popular Linux
 Follow Sonatype documentation if you are using this EC2 instance for migrating an old instance of Nexus Repository to it.
 
 # Maintenance and Troubleshooting
-
-Kurian can help with configuring the application for your specific needs. Contact us with details to contact@kurianinc.us
+- The Nexus Repository Manager service is `nexus`, and it can be managed using a standard options available for a Linux service.
+- The application can be maintained following the official documents.
+- Kurian can help with configuring the application for your specific needs using this AMI. Contact us with details to contact@kurianinc.us
 
 # Remote Access to EC2 Node
 
