@@ -12,6 +12,19 @@ Refer Tomcat official documentation at https://tomcat.apache.org/index.html for 
 - The AMI is built using patched operating system and production grade. 
 - No custom configuration and so it is easy to do any additional configuration needed for a specific environment.
 
+# Configuration
+- When an EC2 node is spun up from this AMI, Tomcat service would be up and running on port 8080 over HTTP.
+- Tomcat on this machine can be managed as a UNIX service as follows:
+  * `$ sudo systemctl start|stop|status tomcat` # On platforms that support `systemd`
+  * `$ sudo service tomcat start|stop|status` # On platforms that doesn't support `systemd`, mainly Amazon Linux 2018.
+- Both `JAVA_HOME` and `CATALINA_HOME` are globally defined by having those set in `/etc/profile.d/set-tomcat-env.sh`. The locations of Java and Tomcat directories can be found from those settings on the target platform.  
+
+# Unsupported Configurations
+Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
+- Name of Software to be on the AMI with version numbers.
+- Linux distribution and the version.
+- The EC2 instance type you plan to spin up from the AMI (optional).
+
 # How It Works
 - When an EC2 node spun up from this AMI, Tomcat would be up and running on port 8080 over HTTP.
 - Additional configurations such as adding SSL encryption (access over HTTPS), reverse proxy and Docker registry can be set up following the official documentation. 
@@ -49,19 +62,6 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Tomcat 10 AMI for openSUSE Leap 15.2]()
 - [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 12 SP5]()
 - [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 15 SP2]()
-
-# Configuration
-- When an EC2 node is spun up from this AMI, Tomcat service would be up and running on port 8080 over HTTP.
-- Tomcat on this machine can be managed as a UNIX service as follows:
- * $ sudo systemctl start|stop|status tomcat # On platforms that support `systemd`
- * $ sudo service tomcat start|stop|status # On platforms that doesn't support `systemd`, mainly Amazon Linux 2018.
-- Both `JAVA_HOME` and `CATALINA_HOME` are globally defined by having those set in `/etc/profile.d/set-tomcat-env.sh`. The locations of Java and Tomcat directories can be found from those settings on the target platform.  
-
-# Unsupported Configurations
-Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
-- Name of Software to be on the AMI with version numbers.
-- Linux distribution and the version.
-- The EC2 instance type you plan to spin up from the AMI (optional).
 
 # Upgrade
 Follow official Apache Tomcat documentation for upgrdes.
