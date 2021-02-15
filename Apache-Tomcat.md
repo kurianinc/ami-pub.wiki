@@ -53,8 +53,8 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 # Configuration
 - When an EC2 node is spun up from this AMI, Tomcat service would be up and running on port 8080 over HTTP.
 - Tomcat on this machine can be managed as a UNIX service as follows:
-* $ sudo systemctl start|stop|status tomcat # On platforms that support `systemd`
-* $ sudo service tomcat start|stop|status # On platforms that doesn't support `systemd`, mainly Amazon Linux 2018.
+ * $ sudo systemctl start|stop|status tomcat # On platforms that support `systemd`
+ * $ sudo service tomcat start|stop|status # On platforms that doesn't support `systemd`, mainly Amazon Linux 2018.
 - Both `JAVA_HOME` and `CATALINA_HOME` are globally defined by having those set in `/etc/profile.d/set-tomcat-env.sh`. The locations of Java and Tomcat directories can be found from those settings on the target platform.  
 
 # Unsupported Configurations
