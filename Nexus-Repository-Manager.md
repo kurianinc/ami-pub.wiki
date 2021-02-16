@@ -12,20 +12,20 @@ A repository manager is a key component in a CI/CD pipeline. It has to store a w
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Apache Web Server AMI for Amazon Linux 2018]()
-- [Apache Web Server AMI for Amazon Linux 2]()
-- [Apache Web Server AMI for CentOS 7]()
-- [Apache Web Server AMI for CentOS 8]() 
-- [Apache Web Server AMI for Red Hat Enterprise Linux 7]()
-- [Apache Web Server AMI for Red Hat Enterprise Linux 8]()
-- [Apache Web Server AMI for Fedora 31]()
-- [Apache Web Server AMI for Debian 10]()
-- [Apache Web Server AMI for Ubuntu 16.04]()
-- [Apache Web Server AMI for Ubuntu 18.04]()
-- [Apache Web Server AMI for Ubuntu 20.04]()
+- [Apache Web Server AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08WQ2Q2XN)
+- [Apache Web Server AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08WPWTPGK)
+- [Apache Web Server AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08WQ3ZTV7)
+- [Apache Web Server AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08WQ6H7HY) 
+- [Apache Web Server AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08WPB3GW5)
+- [Apache Web Server AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08WPRP7R3)
+- [Apache Web Server AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08WPLD3XN)
+- [Apache Web Server AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08WPTZ4Z4)
+- [Apache Web Server AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WPC198F)
+- [Apache Web Server AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08WPZ3MSL)
+- [Apache Web Server AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08WPC26LX)
 - [Apache Web Server AMI for openSUSE Leap 15.2]()
-- [Apache Web Server AMI for SUSE Linux Enterprise Server 12 SP5]()
-- [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2]()
+- [Apache Web Server AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08WP9Z7RD)
+- [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08WQ97TM7)
 
 # Configuration
 - When an EC2 node spun up from this AMI, Nexus Repository Manager would be up and running on port 8081 over HTTP.
