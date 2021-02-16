@@ -7,7 +7,7 @@ Postfix can be used as a full-featured SMTP server or as a Mail Transfer Agent (
 Following distributions and versions of AMIs are available on AWS Marketplace:
 
 - [Postfix Mail Server for Debian Linux 10](https://aws.amazon.com/marketplace/pp/B08WLZ4FWJ)
-- [Postfix Mail Server for Amazon Linux 2018]()
+- [Postfix Mail Server for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08WPYPLFC)
 - [Postfix Mail Server for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08WN3NVNT)
 - [Postfix Mail Server for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WLZ84G8)
 - [Postfix Mail Server for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08V5MVTHY)
