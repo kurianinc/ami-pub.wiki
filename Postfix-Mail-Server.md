@@ -8,7 +8,7 @@ Following distributions and versions of AMIs are available on AWS Marketplace:
 
 - [Postfix Mail Server for Debian Linux 10](https://aws.amazon.com/marketplace/pp/B08WLZ4FWJ)
 - [Postfix Mail Server for Amazon Linux 2018]()
-- [Postfix Mail Server for Amazon Linux 2]()
+- [Postfix Mail Server for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08WN3NVNT)
 - [Postfix Mail Server for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WLZ84G8)
 - [Postfix Mail Server for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08V5MVTHY)
 - [Postfix Mail Server for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08WLZ23C3)
