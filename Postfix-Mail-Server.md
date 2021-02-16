@@ -15,7 +15,7 @@ Following distributions and versions of AMIs are available on AWS Marketplace:
 - [Postfix Mail Server for CentOS 7](https://aws.amazon.com/marketplace/pp/B08WM129LN)
 - [Postfix Mail Server for CentOS 8](https://aws.amazon.com/marketplace/pp/B08WLY1C3X)
 - [Postfix Mail Server for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08WM156YL)
-- [Postfix Mail Server for Red Hat Enterprise Linux 8]()
+- [Postfix Mail Server for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08WQ1BLP8)
 - [Postfix Mail Server for Fedora 31]()
 - [Postfix Mail Server for SUSE Linux 12]()
 - [Postfix Mail Server for SUSE Linux 15]()
