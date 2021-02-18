@@ -49,19 +49,19 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 
 ## Tomcat 10
 - [Apache Tomcat 10 AMI for Amazon Linux 2018]()
-- [Apache Tomcat 10 AMI for Amazon Linux 2]()
-- [Apache Tomcat 10 AMI for CentOS 7]()
-- [Apache Tomcat 10 AMI for CentOS 8]() 
+- [Apache Tomcat 10 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08WX38LXF)
+- [Apache Tomcat 10 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08WWMHQQ2)
+- [Apache Tomcat 10 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08WXFFZ46) 
 - [Apache Tomcat 10 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08WRVGM69)
-- [Apache Tomcat 10 AMI for Red Hat Enterprise Linux 8]()
-- [Apache Tomcat 10 AMI for Fedora 31]()
+- [Apache Tomcat 10 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08WX7FXRB)
+- [Apache Tomcat 10 AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08WWNM4PZ)
 - [Apache Tomcat 10 AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08WRRFDCJ)
-- [Apache Tomcat 10 AMI for Ubuntu 16.04]()
-- [Apache Tomcat 10 AMI for Ubuntu 18.04]()
-- [Apache Tomcat 10 AMI for Ubuntu 20.04]()
+- [Apache Tomcat 10 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WWRV9CY)
+- [Apache Tomcat 10 AMI for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08WWNWXLH)
+- [Apache Tomcat 10 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08WWXZ18V)
 - [Apache Tomcat 10 AMI for openSUSE Leap 15.2]()
-- [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 12 SP5]()
-- [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 15 SP2]()
+- [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08WWG3B4Y)
+- [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08WWTZCWJ)
 
 # Upgrade
 Follow official Apache Tomcat documentation for upgrdes.
