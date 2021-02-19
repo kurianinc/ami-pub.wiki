@@ -48,7 +48,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 15 SP2]()
 
 ## Tomcat 10
-- [Apache Tomcat 10 AMI for Amazon Linux 2018]()
+- [Apache Tomcat 10 AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08WWSLGVD)
 - [Apache Tomcat 10 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08WX38LXF)
 - [Apache Tomcat 10 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08WWMHQQ2)
 - [Apache Tomcat 10 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08WXFFZ46) 
