@@ -12,12 +12,15 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [[LAMP Stack|LAMP-Stack]]
 - [OpenJDK Java Machine](https://github.com/kurianinc/ami-pub/wiki/Java-Machine)
 - [[Wordpress on LAMP Stack|Wordpress-AMI-by-Kurian]]
+- [Joomla! on LAMP Stack](https://github.com/kurianinc/ami-pub/wiki/Joomla)
 - [Patched Linux Distributions](https://github.com/kurianinc/ami-pub/wiki/Patched-Linux-AMIs)
 - [[CIS Benchmark Hardened Linux AMIs|CIS Benchmark Hardened Linux AMIs]]
 - [[DevOps Desk with Ansible|DevOps Desk]]
 - [[Nagios Server|Nagios-Core-Server-4.x]]
 - [Postfix Mail Server](https://github.com/kurianinc/ami-pub/wiki/Postfix-Mail-Server)
 - [Nexus Repository Manager](https://github.com/kurianinc/ami-pub/wiki/Nexus-Repository-Manager)
+- [GitLab CE](https://github.com/kurianinc/ami-pub/wiki/GitLab-CE)
+
 
 ## Support
 
