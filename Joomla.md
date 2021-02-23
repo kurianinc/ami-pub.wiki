@@ -32,14 +32,14 @@ Kurian releases latest, stable versions of open source software on popular Linux
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Apache Tomcat 9 AMI for Amazon Linux 2018]()
+- [Apache Joomla 3.9.24 AMI for Amazon Linux 2018]()
 - [Apache Tomcat 9 AMI for Amazon Linux 2]()
 - [Apache Tomcat 9 AMI for CentOS 7]()
 - [Apache Tomcat 9 AMI for CentOS 8]() 
 - [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 7]()
 - [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 8]()
 - [Apache Tomcat 9 AMI for Fedora 31]()
-- [Apache Tomcat 9 AMI for Debian 10]()
+- [Apache Joomla 3.9.24 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08X4WPNGX)
 - [Apache Tomcat 9 AMI for Ubuntu 16.04]()
 - [Apache Tomcat 9 AMI for Ubuntu 18.04]()
 - [Apache Tomcat 9 AMI for Ubuntu 20.04]()
