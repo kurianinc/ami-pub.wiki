@@ -2,16 +2,15 @@
 GitLab is a full-featured DevOps platform that can be used to manage all aspects from application development through build and deployment. The implementation of Git source code management (SCM) system is one of the main features among multiple features it offers out-of-the-box. GitLab has a community edition which is open-source and free, and a licensed enterprise edition that has extra features. This AMI contains the community edition.      
 
 # Features
-- Fully configured service that is available for deploying Java applications when the EC2 node is up and running.
-- The AMI is built using patched operating system and production grade. 
-- No custom configuration and so it is easy to do any additional configuration needed for a specific environment.
+- Full featured implementation of Git source code management system.
+- An integrated DevOps environment that covers standard source code control, build, artifacts management and deployment features.  
+- Built-in support for setting up CI/CD pipeline. 
 
 # Configuration
-- When an EC2 node is spun up from this AMI, Tomcat service would be up and running on port 8080 over HTTP.
-- Tomcat on this machine can be managed as a UNIX service as follows:
-  * `$ sudo systemctl start|stop|status tomcat` # On platforms that support `systemd`
-  * `$ sudo service tomcat start|stop|status` # On platforms that doesn't support `systemd`, mainly Amazon Linux 2018.
-- Both `JAVA_HOME` and `CATALINA_HOME` are globally defined by having those set in `/etc/profile.d/set-tomcat-env.sh`. The locations of Java and Tomcat directories can be found from those settings on the target platform.  
+- When an EC2 node is spun up from this AMI, GitLab would be up and running on port 80 over HTTP.
+- Configure a CNAME for the instance and point that to the new instance. Example, gitlab.yourcompany.com.
+- When GitLab is accessed on the browser first time you will be asked to set the password for the administrative user `root`. Set that and login into the application to complete the configuration and initial set up such as creating source code repositories.
+- Refer official documentation for specific maintenance and configuration tasks https://docs.gitlab.com/ee/administration/   
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
@@ -25,40 +24,23 @@ Kurian releases latest, stable versions of open source software on popular Linux
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-## Tomcat 9
-- [Apache Tomcat 9 AMI for Amazon Linux 2018]()
-- [Apache Tomcat 9 AMI for Amazon Linux 2]()
-- [Apache Tomcat 9 AMI for CentOS 7]()
-- [Apache Tomcat 9 AMI for CentOS 8]() 
-- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 7]()
-- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 8]()
-- [Apache Tomcat 9 AMI for Fedora 31]()
-- [Apache Tomcat 9 AMI for Debian 10]()
-- [Apache Tomcat 9 AMI for Ubuntu 16.04]()
-- [Apache Tomcat 9 AMI for Ubuntu 18.04]()
-- [Apache Tomcat 9 AMI for Ubuntu 20.04]()
-- [Apache Tomcat 9 AMI for openSUSE Leap 15.2]()
-- [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 12 SP5]()
-- [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 15 SP2]()
-
-## Tomcat 10
-- [Apache Tomcat 10 AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08WWSLGVD)
-- [Apache Tomcat 10 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08WX38LXF)
-- [Apache Tomcat 10 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08WWMHQQ2)
-- [Apache Tomcat 10 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08WXFFZ46) 
-- [Apache Tomcat 10 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08WRVGM69)
-- [Apache Tomcat 10 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08WX7FXRB)
-- [Apache Tomcat 10 AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08WWNM4PZ)
-- [Apache Tomcat 10 AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08WRRFDCJ)
-- [Apache Tomcat 10 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WWRV9CY)
-- [Apache Tomcat 10 AMI for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08WWNWXLH)
-- [Apache Tomcat 10 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08WWXZ18V)
-- [Apache Tomcat 10 AMI for openSUSE Leap 15.2]()
-- [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08WWG3B4Y)
-- [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08WWTZCWJ)
+- [GitLab CE AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08X4VB8PV)
+- [GitLab CE AMI AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08X4W3VTL)
+- [GitLab CE AMI AMI for CentOS 7]()
+- [GitLab CE AMI AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08X4W73PT) 
+- [GitLab CE AMI AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08X4V5DC9)
+- [GitLab CE AMI AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08X4VJ7L5)
+- [GitLab CE AMI AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08X4WQ6DL)
+- [GitLab CE AMI AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08X4STQ3F)
+- [GitLab CE AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08X4W1L5Y)
+- [GitLab CE AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08X4WQJY9)
+- [GitLab CE AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08X4WRVFS)
+- [GitLab CE AMI for openSUSE Leap 15.2]()
+- [GitLab CE AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08X4QZ6LP)
+- [GitLab CE AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08X4WRLVN)
 
 # Upgrade
-Follow official Apache Tomcat documentation for upgrdes.
+Follow official GitLab documentation for possible upgrade options.
 
 # Maintenance and Troubleshooting
 - Kurian can help with configuring the application for your specific needs using this AMI. Contact us with details to contact@kurianinc.us
@@ -75,4 +57,4 @@ Following are the standard AWS defined users available for SSH when a node is pr
 - Ubuntu: ubuntu
 
 # Release history
-- 02/15/2021 - Initial release of version 10.0.2 on Debian 10, Ubuntu 16.04/18.04/20.04, Amazon Linux 2018/2, Fedora 31, CentOS 7.9/8.3, RHEL 7.9/8.3, SUSE 12.5/15.2, openSUSE Leap 15.2
+- 02/18/2021 - Initial release of version 13.8.4 on Debian 10, Ubuntu 16.04/18.04/20.04, Amazon Linux 2018/2, Fedora 31, CentOS 7.9/8.3, RHEL 7.9/8.3, SUSE 12.5/15.2, openSUSE Leap 15.2
