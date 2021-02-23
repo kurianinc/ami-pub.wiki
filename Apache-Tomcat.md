@@ -32,20 +32,20 @@ Kurian releases latest, stable versions of open source software on popular Linux
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
 ## Tomcat 9
-- [Apache Tomcat 9 AMI for Amazon Linux 2018]()
-- [Apache Tomcat 9 AMI for Amazon Linux 2]()
-- [Apache Tomcat 9 AMI for CentOS 7]()
-- [Apache Tomcat 9 AMI for CentOS 8]() 
-- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 7]()
-- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 8]()
-- [Apache Tomcat 9 AMI for Fedora 31]()
-- [Apache Tomcat 9 AMI for Debian 10]()
-- [Apache Tomcat 9 AMI for Ubuntu 16.04]()
-- [Apache Tomcat 9 AMI for Ubuntu 18.04]()
-- [Apache Tomcat 9 AMI for Ubuntu 20.04]()
+- [Apache Tomcat 9 AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08X4MRC66)
+- [Apache Tomcat 9 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08X4MXL84)
+- [Apache Tomcat 9 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08X4RT1HJ)
+- [Apache Tomcat 9 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08X4QTTWX) 
+- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08X4MJD8D)
+- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08X4MW16L)
+- [Apache Tomcat 9 AMI for Fedora 31](https://aws.amazon.com/marketplace/pp/B08X4QL9RB)
+- [Apache Tomcat 9 AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08X4KQLCB)
+- [Apache Tomcat 9 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08X4PX3WC)
+- [Apache Tomcat 9 AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08X4QLJ89)
+- [Apache Tomcat 9 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08X4QNFSW)
 - [Apache Tomcat 9 AMI for openSUSE Leap 15.2]()
 - [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 12 SP5]()
-- [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 15 SP2]()
+- [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08X4R4FSB)
 
 ## Tomcat 10
 - [Apache Tomcat 10 AMI for Amazon Linux 2018](https://aws.amazon.com/marketplace/pp/B08WWSLGVD)
