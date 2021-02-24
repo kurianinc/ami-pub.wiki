@@ -32,20 +32,20 @@ Kurian releases latest, stable versions of open source software on popular Linux
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Apache Joomla 3.9.24 AMI for Amazon Linux 2018]()
-- [Apache Tomcat 9 AMI for Amazon Linux 2]()
-- [Apache Tomcat 9 AMI for CentOS 7]()
-- [Apache Tomcat 9 AMI for CentOS 8]() 
-- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 7]()
-- [Apache Tomcat 9 AMI for Red Hat Enterprise Linux 8]()
-- [Apache Tomcat 9 AMI for Fedora 31]()
-- [Apache Joomla 3.9.24 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08X4WPNGX)
-- [Apache Tomcat 9 AMI for Ubuntu 16.04]()
-- [Apache Tomcat 9 AMI for Ubuntu 18.04]()
-- [Apache Tomcat 9 AMI for Ubuntu 20.04]()
-- [Apache Tomcat 9 AMI for openSUSE Leap 15.2]()
-- [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 12 SP5]()
-- [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 15 SP2]()
+- [Joomla 3.9.24 AMI for Amazon Linux 2018]()
+- [Joomla 3.9.24 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08XB86GVT)
+- [Joomla 3.9.24 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08X9WX3VZ)
+- [Joomla 3.9.24 AMI for CentOS 8]() 
+- [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08XB6RPWQ)
+- [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08XBV24HD)
+- [Joomla 3.9.24 AMI for Fedora 31]()
+- [Joomla 3.9.24 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08X4WPNGX)
+- [Joomla 3.9.24 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08XB1L157)
+- [Joomla 3.9.24 AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08XBGKJV5)
+- [Joomla 3.9.24 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08XB61MX8)
+- [Joomla 3.9.24 AMI for openSUSE Leap 15.2]()
+- [Joomla 3.9.24 AMI for SUSE Linux Enterprise Server 12 SP5]()
+- [Joomla 3.9.24 AMI for SUSE Linux Enterprise Server 15 SP2]()
 
 
 # Upgrade
