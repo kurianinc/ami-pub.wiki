@@ -1,7 +1,8 @@
 # Drupal Content Management System
-Joomla is an award winning, free and open source content management system (CMS) for publishing web content. It is built on a model view controller web application framework that can be used independently of the CMS that allows you to build powerful online applications. It can be used for building variety of websites like corporate websites or portals, intranets and extranets, small business websites, online magazines, newspapers and publications, eCommerce and online reservations, government, nonprofit and organizational websites, community based, school and church websites or portals and personal or family homepages.
+Drupal is a free and open-source content-management system (CMS) that is flexible and multilingual. It can be customized to run simple websites through complex web applications. With thousands of free modules and themes Drupal based websites will help you attract the audience you need to deliver your message, grow brand awareness, and build your community.
+This is a repackaged open source software product wherein additional charges apply for support by Kurian.
 
-This AMI is built using the latest versions of Apache, MariaDB database and PHP on the target operating system patched with updates. The MariaDB database is secured to prevent any unwanted access for increased security. When a machine is spun up using this AMI Joomla would be up and running and ready for configuring for your specific requirements.      
+This AMI is built using the latest versions of Apache, MariaDB database and PHP on the target Linux operating system (LAMP stack) that is patched with updates. The MariaDB database is secured to prevent any unwanted access for increased security. When a machine is spun up using this AMI Drupal would be up and running and ready for configuring for your specific requirements.      
 
 # Features
 - AMI with the latest versions of Apache, MariaDB database and PHP (LAMP stack) on the target operating system patched with updates.
@@ -33,16 +34,16 @@ Kurian releases latest, stable versions of open source software on popular Linux
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
 - [Joomla 3.9.24 AMI for Amazon Linux 2018]()
-- [Joomla 3.9.24 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08XB86GVT)
-- [Joomla 3.9.24 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08X9WX3VZ)
+- [Joomla 3.9.24 AMI for Amazon Linux 2]()
+- [Joomla 3.9.24 AMI for CentOS 7]()
 - [Joomla 3.9.24 AMI for CentOS 8]() 
-- [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08XB6RPWQ)
-- [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08XBV24HD)
+- [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 7]()
+- [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08XQVSSMW)
 - [Joomla 3.9.24 AMI for Fedora 31]()
-- [Joomla 3.9.24 AMI for Debian 10](http://aws.amazon.com/marketplace/pp/B08X4WPNGX)
-- [Joomla 3.9.24 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08XB1L157)
-- [Joomla 3.9.24 AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08XBGKJV5)
-- [Joomla 3.9.24 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08XB61MX8)
+- [Joomla 3.9.24 AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08XQVMWYJ)
+- [Joomla 3.9.24 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08XQWKBNJ)
+- [Joomla 3.9.24 AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08XQT5JX2)
+- [Joomla 3.9.24 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08XQX2XPZ)
 - [Joomla 3.9.24 AMI for openSUSE Leap 15.2]()
 - [Joomla 3.9.24 AMI for SUSE Linux Enterprise Server 12 SP5]()
 - [Joomla 3.9.24 AMI for SUSE Linux Enterprise Server 15 SP2]()
@@ -66,4 +67,4 @@ Following are the standard AWS defined users available for SSH when a node is pr
 - Ubuntu: ubuntu
 
 # Release history
-- 02/15/2021 - Initial release of version Joomla 3.9.24 on Debian 10, Ubuntu 16.04/18.04/20.04, Amazon Linux 2,  CentOS 7.9/8.3, RHEL 7.9/8.3
+- 02/28/2021 - Initial release of Drupal 9.1.4 on Debian 10, Ubuntu 16.04/18.04/20.04, Amazon Linux 2,  CentOS 7.9/8.3, RHEL 7.9/8.3
