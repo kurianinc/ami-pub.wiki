@@ -59,12 +59,12 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Tomcat 10 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WWRV9CY)
 - [Apache Tomcat 10 AMI for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08WWNWXLH)
 - [Apache Tomcat 10 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08WWXZ18V)
-- [Apache Tomcat 10 AMI for openSUSE Leap 15.2]()
+- [Apache Tomcat 10 AMI for openSUSE Leap 15.2](https://aws.amazon.com/marketplace/pp/B08XBZRQNV)
 - [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08WWG3B4Y)
 - [Apache Tomcat 10 AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08WWTZCWJ)
 
 # Upgrade
-Follow official Apache Tomcat documentation for upgrdes.
+Follow official Apache Tomcat documentation for upgrades.
 
 # Maintenance and Troubleshooting
 - Kurian can help with configuring the application for your specific needs using this AMI. Contact us with details to contact@kurianinc.us
