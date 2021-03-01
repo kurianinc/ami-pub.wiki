@@ -23,7 +23,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Web Server AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08WPC198F)
 - [Apache Web Server AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08WPZ3MSL)
 - [Apache Web Server AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08WPC26LX)
-- [Apache Web Server AMI for openSUSE Leap 15.2]()
+- [Apache Web Server AMI for openSUSE Leap 15.2](https://aws.amazon.com/marketplace/pp/B08XBY5WHF)
 - [Apache Web Server AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B08WP9Z7RD)
 - [Apache Web Server AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08WQ97TM7)
 
