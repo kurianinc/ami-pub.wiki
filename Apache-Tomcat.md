@@ -43,7 +43,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Tomcat 9 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08X4PX3WC)
 - [Apache Tomcat 9 AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08X4QLJ89)
 - [Apache Tomcat 9 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08X4QNFSW)
-- [Apache Tomcat 9 AMI for openSUSE Leap 15.2]()
+- [Apache Tomcat 9 AMI for openSUSE Leap 15.2](https://aws.amazon.com/marketplace/pp/B08XVV618N)
 - [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 12 SP5]()
 - [Apache Tomcat 9 AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B08X4R4FSB)
 
