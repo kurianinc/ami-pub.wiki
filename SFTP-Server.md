@@ -31,14 +31,23 @@ Kurian releases latest, stable versions of open source software on popular Linux
 
 # Configuration
 
+- Spin up an EC2 node with this AMI with adequate storage on the root partition to support your file transfer requirements.
 - SSH into the new EC2 instance as user specific to the operating system. See `Remote Access to EC2 Node` below to see the users listed.
-- The Postfix service can be managed using the systemd command `sudo systemctl start|stop|status postfix`. The service will be up and running when the node is ready. The service can also be managed using postfix commands: `postfix start|stop|status`.
-- After the EC2 node is spun up refer the Postfix documentation for setting it up. Kurian also provides professional services to configure mail or MTA services for any AWS environment based on this AMI.
+- Change the password for default user `ftpusr` using either `passwd` or `chpasswd`, as in the following example:
+$ echo ftpusr:PASSWORD | sudo chpasswd
+- Make additional users using the script /usr/local/bin/create-ftp-user.sh 
+$ sudo /usr/local/bin/create-ftp-user.sh USER PASSWORD
+
+- Each user has the home directory at /sftp/USER and sub-directories Incoming and Outgoing. When the user if logged into SFTP server these subdirectories will be visible. If this directory structure needs to be custom, create that under the home directory and set owner and permission same as that the Incoming and Outgoing directories are configured with.
+- Check access to new SFTP server following standard FTP client procedures using any client as the default user or any other new user setup by you. From command-line you can verify it could be:
+$ sftp ftpusr@EC2-NODE-PUBLIC-IP
+
+- If the SFTP server is published with CNAME such a sftp.yourcompany.com, point the CNAME to the IP address. It's recommended to use an EIP as you will have the freedom upgrade the SFTP server with a new AMI in the future.
 
 # Upgrade
 
-- Move existing Postfix configurations to a new instance and restart the `postfix` service.
-- To upgrade to a new version of Postfix, spin up a new host with that version and move the configurations to that host. In place upgrade is not recommended unless it's not used in production.
+- Upgrade the SFTP server with the latest AMI.
+- Move any custom users manually to the new host.
 
 # Maintenance and Troubleshooting
 
