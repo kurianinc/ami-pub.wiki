@@ -34,7 +34,9 @@ Kurian releases latest, stable versions of open source software on popular Linux
 - Spin up an EC2 node with this AMI with adequate storage on the root partition to support your file transfer requirements.
 - SSH into the new EC2 instance as user specific to the operating system. See `Remote Access to EC2 Node` below to see the users listed.
 - Change the password for default user `ftpusr` using either `passwd` or `chpasswd`, as in the following example:
+```
 $ echo ftpusr:PASSWORD | sudo chpasswd
+```
 - Make additional users using the script /usr/local/bin/create-ftp-user.sh 
 $ sudo /usr/local/bin/create-ftp-user.sh USER PASSWORD
 
