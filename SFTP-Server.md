@@ -49,7 +49,7 @@ Match group sftpusers
 $ sudo service sshd restart #On Debian based systems the service could be ssh.
 ```
 
-- Change the password for default user `ftpusr` using either `passwd` or `chpasswd`, as in the following example:
+- Change the password for default user `ftpusr` (default password - `randompass`) using either `passwd` or `chpasswd`, as in the following example:
 ```
 $ echo ftpusr:PASSWORD | sudo chpasswd
 ```
