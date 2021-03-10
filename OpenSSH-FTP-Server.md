@@ -49,17 +49,13 @@ Match group sftpusers
 $ sudo service sshd restart #On Debian based systems the service could be ssh.
 ```
 
-- Change the password for default user `ftpusr` (default password - `randompass`) using either `passwd` or `chpasswd`, as in the following example:
-```
-$ echo ftpusr:PASSWORD | sudo chpasswd
-```
-- Make additional users using the script `/usr/local/bin/create-ftp-user.sh` 
+- Create ftp users using the script `/usr/local/bin/create-ftp-user.sh` 
 ```
 $ sudo /usr/local/bin/create-ftp-user.sh USER PASSWORD
 ```
 
 - Each user has the home directory at `/sftp/USER` and sub-directories Incoming and Outgoing. When the user if logged into SFTP server these subdirectories will be visible. If this directory structure needs to be custom, create that under the home directory and set owner and permission same as that the Incoming and Outgoing directories are configured with. Look up in `/usr/local/bin/create-ftp-user.sh` for directions on how the user directories are setup.
-- Check access to new SFTP server following standard FTP client procedures using any client as the default user or any other new user setup by you. From command-line you can verify it could be:
+- Check access to new SFTP server following standard FTP client procedures using any client as the default user or any other new user setup by you. From command-line, the sftp client can be started as follows:
 ```
 $ sftp ftpusr@EC2-NODE-PUBLIC-IP
 ```
