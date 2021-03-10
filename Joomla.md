@@ -35,7 +35,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Joomla 3.9.24 AMI for Amazon Linux 2018]()
 - [Joomla 3.9.24 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08XB86GVT)
 - [Joomla 3.9.24 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08X9WX3VZ)
-- [Joomla 3.9.24 AMI for CentOS 8]() 
+- [Joomla 3.9.24 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08YK82782) 
 - [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08XB6RPWQ)
 - [Joomla 3.9.24 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08XBV24HD)
 - [Joomla 3.9.24 AMI for Fedora 31]()
