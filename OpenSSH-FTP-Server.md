@@ -7,20 +7,20 @@ SFTP Server by Kurian is based on the OpenSSH Server platform and it is configur
 
 Following distributions and versions of AMIs are available on AWS Marketplace:
 
-- [Postfix Mail Server for Debian Linux 10]()
-- [Postfix Mail Server for Amazon Linux 2018]()
-- [Postfix Mail Server for Amazon Linux 2]()
-- [Postfix Mail Server for Ubuntu 16.04]()
-- [Postfix Mail Server for Ubuntu 18.04]()
+- [Postfix Mail Server for Debian Linux 10](http://aws.amazon.com/marketplace/pp/B08YNVWZSX)
+- [Postfix Mail Server for Amazon Linux 2018](Not supported)
+- [Postfix Mail Server for Amazon Linux 2](http://aws.amazon.com/marketplace/pp/B08YNVWZSX)
+- [Postfix Mail Server for Ubuntu 16.04](http://aws.amazon.com/marketplace/pp/B08YP17MCC)
+- [Postfix Mail Server for Ubuntu 18.04](http://aws.amazon.com/marketplace/pp/B08YNYTKRB)
 - [Postfix Mail Server for Ubuntu 20.04]()
-- [Postfix Mail Server for CentOS 7]()
-- [Postfix Mail Server for CentOS 8]()
-- [Postfix Mail Server for Red Hat Enterprise Linux 7]()
-- [Postfix Mail Server for Red Hat Enterprise Linux 8]()
-- [Postfix Mail Server for Fedora 31]()
+- [Postfix Mail Server for CentOS 7](Not supported)
+- [Postfix Mail Server for CentOS 8](https://aws.amazon.com/marketplace/pp/B08YP1PPJT)
+- [Postfix Mail Server for Red Hat Enterprise Linux 7](Not supported)
+- [Postfix Mail Server for Red Hat Enterprise Linux 8](Not supported)
+- [Postfix Mail Server for Fedora 31](Not supported)
 - [Postfix Mail Server for SUSE Linux 12]()
-- [Postfix Mail Server for SUSE Linux 15]()
-- [Postfix Mail Server for openSUSE Linux Leap 15.2]()
+- [Postfix Mail Server for SUSE Linux 15](http://aws.amazon.com/marketplace/pp/B08YP539FC)
+- [Postfix Mail Server for openSUSE Linux Leap 15.2](Not supported)
 
 # Unsupported Configurations
 
