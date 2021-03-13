@@ -33,21 +33,20 @@ Kurian releases latest, stable versions of open source software on popular Linux
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Drupal 9.1.4 AMI for Amazon Linux 2018]()
+- [Drupal 9.1.4 AMI for Amazon Linux 2018](Not supported)
 - [Drupal 9.1.4 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08YS5BKLZ)
-- [Drupal 9.1.4 AMI for CentOS 7]()
+- [Drupal 9.1.4 AMI for CentOS 7](Not supported)
 - [Drupal 9.1.4 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08YS6J89G) 
 - [Drupal 9.1.4 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08YS5R77L)
 - [Drupal 9.1.4 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08XQVSSMW)
-- [Drupal 9.1.4 AMI for Fedora 31]()
+- [Drupal 9.1.4 AMI for Fedora 31](Not supported)
 - [Drupal 9.1.4 AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B08XQVMWYJ)
 - [Drupal 9.1.4 AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B08XQWKBNJ)
 - [Drupal 9.1.4 AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B08XQT5JX2)
 - [Drupal 9.1.4 AMI for Ubuntu 20.04](https://aws.amazon.com/marketplace/pp/B08XQX2XPZ)
-- [Drupal 9.1.4 AMI for openSUSE Leap 15.2]()
-- [Drupal 9.1.4 AMI for SUSE Linux Enterprise Server 12 SP5]()
-- [Drupal 9.1.4 AMI for SUSE Linux Enterprise Server 15 SP2]()
-
+- [Drupal 9.1.4 AMI for openSUSE Leap 15.2](Not supported)
+- [Drupal 9.1.4 AMI for SUSE Linux Enterprise Server 12 SP5](Not supported)
+- [Drupal 9.1.4 AMI for SUSE Linux Enterprise Server 15 SP2](Not supported)
 
 # Upgrade
 Follow official Joomla documentation for upgrades and migration at https://docs.joomla.org/Special:MyLanguage/Portal:Upgrading_Versions.
