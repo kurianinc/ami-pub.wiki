@@ -35,7 +35,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 
 - [Drupal 9.1.4 AMI for Amazon Linux 2018](Not supported)
 - [Drupal 9.1.4 AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08YS5BKLZ)
-- [Drupal 9.1.4 AMI for CentOS 7](Not supported)
+- [Drupal 9.1.4 AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08YS7VFZY)
 - [Drupal 9.1.4 AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08YS6J89G) 
 - [Drupal 9.1.4 AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B08YS5R77L)
 - [Drupal 9.1.4 AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08XQVSSMW)
