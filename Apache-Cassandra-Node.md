@@ -40,7 +40,7 @@ Cassandra client ports:
 9042	Cassandra client port.
 9160	Cassandra client port (Thrift).
 9142	Default for native_transport_port_ssl, useful when both encrypted and unencrypted connections are required
-
+```
 - The EC2 node would run a standalone Cassandra installation by default. 
 - If the node has to be added to a cluster make suitable changes and restart the service.
 - The Cassandra installation is at /opt/cassandra/apache-cassandra-VERSION (e.g. /opt/cassandra/apache-cassandra-3.11.10). 
