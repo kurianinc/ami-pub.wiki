@@ -29,6 +29,18 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 
 # Configuration
 - When an EC2 node spun up from this AMI, Cassandra service would be up and running on port 9042.
+- Depending on the configuration of the cluster to which the node has to join, more ports need to be opened as follows:
+  
+## Cassandra inter-node ports
+  - 7000	Cassandra inter-node cluster communication.
+  - 7001	Cassandra SSL inter-node cluster communication.
+  - 7199	Cassandra JMX monitoring port.
+
+## Cassandra client ports
+  - 9042	Cassandra client port.
+  - 9160	Cassandra client port (Thrift).
+  - 9142	Default for native_transport_port_ssl, useful when both encrypted and unencrypted connections are required
+
 - The EC2 node would run a standalone Cassandra installation by default. 
 - If the node has to be added to a cluster make suitable changes and restart the service.
 - The Cassandra installation is at /opt/cassandra/apache-cassandra-VERSION (e.g. /opt/cassandra/apache-cassandra-3.11.10). 
