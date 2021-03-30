@@ -6,11 +6,11 @@ Compliance to the FIPS 140 standard is required for several US-government regula
 
 Kurian offers FIPS 140-2 compliant AMIs for the following platforms:
 
-- [FIPS 140-2 compliant AMI for CentOS 7]()
-- [FIPS 140-2 compliant AMI for CentOS 8]()
-- [FIPS 140-2 compliant AMI for Red Hat Enterprise Linux 7]()
-- [FIPS 140-2 compliant AMI for Red Hat Enterprise Linux 8]()
-- [FIPS 140-2 compliant AMI for Amazon Linux 2]()
+- [FIPS 140-2 compliant AMI for CentOS 7](https://aws.amazon.com/marketplace/pp/B08ZJFYHC6)
+- [FIPS 140-2 compliant AMI for CentOS 8](https://aws.amazon.com/marketplace/pp/B08ZGZC7G6)
+- [FIPS 140-2 compliant AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B091CNCHHS)
+- [FIPS 140-2 compliant AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B08ZJG9PKC)
+- [FIPS 140-2 compliant AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B08ZJ4YQ3N)
 
 # Configuration
 There is no specific configuration needed. Check if FIPS mode is enabled on the EC2 node as follows:
