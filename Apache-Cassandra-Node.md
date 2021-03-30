@@ -12,14 +12,14 @@ Apache Cassandra is an open-source, distributed, wide-column store, NoSQL databa
 
 Click on the links below to take you to Amazon Marketplace for spinning up EC2 nodes.
 
-- [Apache Cassandra Node AMI for Amazon Linux 2018](TBD)
-- [Apache Cassandra Node AMI for Amazon Linux 2](TBD)
+- [Apache Cassandra Node AMI for Amazon Linux 2018](http://aws.amazon.com/marketplace/pp/B091DWRGM7)
+- [Apache Cassandra Node AMI for Amazon Linux 2](https://aws.amazon.com/marketplace/pp/B091D5Q8X2)
 - [Apache Cassandra Node AMI for CentOS 7](TBD)
 - [Apache Cassandra Node AMI for CentOS 8](TBD) 
-- [Apache Cassandra Node AMI for Red Hat Enterprise Linux 7](TBD)
-- [Apache Cassandra Node AMI for Red Hat Enterprise Linux 8](TBD)
+- [Apache Cassandra Node AMI for Red Hat Enterprise Linux 7](https://aws.amazon.com/marketplace/pp/B091D2MGGF)
+- [Apache Cassandra Node AMI for Red Hat Enterprise Linux 8](https://aws.amazon.com/marketplace/pp/B091D3HX5L)
 - [Apache Cassandra Node AMI for Fedora 31](TBD)
-- [Apache Cassandra Node AMI for Debian 10](TBD)
+- [Apache Cassandra Node AMI for Debian 10](https://aws.amazon.com/marketplace/pp/B091CZ5T7J)
 - [Apache Cassandra Node AMI for Ubuntu 16.04](TBD)
 - [Apache Cassandra Node AMI for Ubuntu 18.04](TBD)
 - [Apache Cassandra Node AMI for Ubuntu 20.04](TBD)
