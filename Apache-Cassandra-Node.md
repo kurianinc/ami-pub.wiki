@@ -23,9 +23,9 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Cassandra Node AMI for Ubuntu 16.04](https://aws.amazon.com/marketplace/pp/B091HSNBP4)
 - [Apache Cassandra Node AMI for Ubuntu 18.04](https://aws.amazon.com/marketplace/pp/B091HWCTTN)
 - [Apache Cassandra Node AMI for Ubuntu 20.04](TBD)
-- [Apache Cassandra Node AMI for openSUSE Leap 15.2](TBD)
-- [Apache Cassandra Node AMI for SUSE Linux Enterprise Server 12 SP5](TBD)
-- [Apache Cassandra Node AMI for SUSE Linux Enterprise Server 15 SP2](TBD)
+- [Apache Cassandra Node AMI for openSUSE Leap 15.2](https://aws.amazon.com/marketplace/pp/B091KTGPCY)
+- [Apache Cassandra Node AMI for SUSE Linux Enterprise Server 12 SP5](https://aws.amazon.com/marketplace/pp/B091J73CWS)
+- [Apache Cassandra Node AMI for SUSE Linux Enterprise Server 15 SP2](https://aws.amazon.com/marketplace/pp/B091KW5LGF)
 
 # Configuration
 - When an EC2 node spun up from this AMI, Cassandra service would be up and running on port 9042.
