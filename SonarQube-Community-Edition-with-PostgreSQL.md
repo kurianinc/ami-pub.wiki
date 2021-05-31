@@ -30,7 +30,7 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 ```
 $ sudo systemctl [start|stop|status] sonarqube.service 
 ```
-- At times due to database connection issues the service might not be fully up. Look at logs under `logs` directory and adjust connection settings in conf/sonar.properties. The `sonarqube.service` must be restarted for any change made in sonar.properties file to take effect.
+- At times due to database connection issues the service might not be fully up. Look at logs under `logs` directory and adjust connection settings in `conf/sonar.properties`. The `sonarqube.service` must be restarted for any change made in sonar.properties file to take effect.
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
