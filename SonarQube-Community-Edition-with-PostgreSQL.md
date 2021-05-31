@@ -24,11 +24,13 @@ Click on the links below to take you to Amazon Marketplace for spinning up EC2 n
 - [Apache Cassandra Node AMI for Ubuntu 20.04]()
 
 # Configuration
-- When an EC2 node spun up from this AMI, the SonarQube service would be available on port 9000. The service can be accessed using the URL http://EC2-NODE-IP:9000
+- When an EC2 node spun up from this AMI, the SonarQube service would be available on port 9000. 
+- The service can be accessed using the URL http://EC2-NODE-IP:9000. Login as admin/admin and when you login first time you will be required to change the password.
 - The service can be managed using standard steps:
 ```
 $ sudo systemctl [start|stop|status] sonarqube.service 
 ```
+- At times due to database connection issues the service might not be fully up. Look at logs under `logs` directory and adjust connection settings in conf/sonar.properties. The `sonarqube.service` must be restarted for any change made in sonar.properties file to take effect.
 
 # Unsupported Configurations
 Kurian releases latest, stable versions of open source software on popular Linux distributions. If you need a configuration that is not currently available in marketplace, send us your requirements to contact@kurianinc.us. Please include the following info in the email:
