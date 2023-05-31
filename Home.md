@@ -21,6 +21,21 @@ All the AMIs offered in the marketplace are documented here; click on the relate
 - [Nexus Repository Manager](https://github.com/kurianinc/ami-pub/wiki/Nexus-Repository-Manager)
 - [GitLab CE](https://github.com/kurianinc/ami-pub/wiki/GitLab-CE)
 
+## Default OS users 
+Use these users when SSH-ing into a VM spun up from an AMI. Most of the Linux distributions have `ec2-user` as the default user, but there are few distributions like Ubuntu that has unique OS users.
+
+- AlmaLinux: ec2-user
+- Amazon Linux: ec2-user
+- CentOS: centos
+- Debian Linux: admin
+- Fedora: fedora
+- Kali Linux: kali
+- openSUSE Linux: ec2-user
+- Oracle Linux: ec2-user
+- Rocky Linux: rocky
+- Red Hat Enterprise Linux: ec2-user
+- SUSE Enterprise Server Linux: ec2-user
+- Ubuntu: ubuntu
 
 ## Support
 
